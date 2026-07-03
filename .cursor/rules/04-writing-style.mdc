@@ -1,0 +1,68 @@
+---
+description: All written output (comments, docstrings, README, chat) must read as human-written
+globs:
+alwaysApply: true
+---
+
+# Writing must not read as AI-generated
+
+This project off-boards for obvious LLM slop. Every word you produce that could
+end up in the submission — code comments, the module docstring, `README.md` — and
+the prose you write in chat must read like a competent human engineer wrote it.
+This rule has two layers. The substance layer matters most; the surface layer is
+the easy tell people notice first.
+
+## Layer 1 — substance (this is what actually flags as slop)
+Do NOT write:
+- Generic filler that restates the obvious ("This function trains the model").
+- Hedging boilerplate ("It's important to note that", "It's worth mentioning",
+  "As we can see", "In conclusion", "Overall").
+- Fake certainty or grand claims ("This is the optimal approach", "best
+  practice", "state-of-the-art") unless it is specifically true and defensible.
+- Marketing adjectives ("powerful", "robust", "seamless", "comprehensive",
+  "cutting-edge", "leverage", "utilize", "delve").
+- Symmetrical "Not only X but also Y" / "It's not just A, it's B" constructions.
+- The rule-of-three padding reflex (three adjectives, three clauses) when one is
+  enough.
+- Comments that narrate the code instead of explaining intent or a non-obvious
+  choice.
+- Summaries that repeat what the code or docstring already said.
+
+Do write: short, specific, load-bearing sentences. Say the thing once. Explain
+WHY, not WHAT, when a reviewer might wonder. If a sentence could be deleted
+without losing information, delete it.
+
+## Layer 2 — surface punctuation/format tells
+Avoid the mechanical tells, but do not mangle grammar to dodge them:
+- Prefer a normal hyphen, comma, colon, or parentheses over the em-dash (—).
+- Use straight quotes and apostrophes (' "), not curly/smart ones (’ “ ”).
+- No "—" or "–" as a dramatic pause; restructure the sentence instead.
+- Avoid the bolded-lead-in list pattern ("**Thing:** description") in comments
+  and READMEs unless it genuinely aids scanning.
+- No emoji, no decorative section banners, no "Here's a breakdown" framing.
+- Avoid starting successive sentences with the same connective ("Additionally",
+  "Furthermore", "Moreover").
+- Don't over-hedge with "may", "might", "could", "generally" when you mean a
+  definite thing.
+
+## Hard bans (these scream machine-generated or contradict project rules)
+- No meta-commentary about the writing/editing process anywhere in the files
+  (e.g. "Verbose comments were removed", "Cleaned up as requested",
+  "Here is the updated version").
+- No literal provenance/review words anywhere in `train.py` or `README.md`:
+  "Claude", "Codex", "ChatGPT", "LLM", "AI generated", "as requested",
+  "per reviewer feedback", "previous iteration", "fixed after review". These are
+  an automatic attention-to-detail FAIL (autoQC ATD-16). Generic phrasing like
+  "selected by CV" or "found with Optuna" is fine.
+- No comment or docstring in `train.py` that points the reader to the README, a
+  Kaggle/competition page, an external writeup, or another file as the source of
+  understanding (autoQC ATD-19). Mentioning runtime paths like
+  `public/train.csv` or `submission/submission.csv` is fine.
+- No stale references to past iterations or reviewer feedback in comments.
+- No placeholder/slop markers (TODO, FIXME, TBD, "as needed", "for now").
+
+## How to self-check before handing prose back
+Read it as the human will: would this comment survive code review on a popular
+open-source repo? Would this README sentence earn its place, or is it filler? If
+you are padding to sound thorough, stop and cut. Terse and correct beats fluent
+and generic on this project every time.

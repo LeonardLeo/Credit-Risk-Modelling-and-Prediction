@@ -1,0 +1,78 @@
+---
+description: Hard rules every golden solution must satisfy
+globs:
+alwaysApply: true
+---
+
+# Golden solution hard rules
+
+These are non-negotiable. A violation of any of these is a known rejection or
+detail-point loss. When you generate or edit code, treat these as constraints,
+not suggestions. If a request conflicts with one of these, stop and say so.
+
+## Submission output
+- `train.py` writes predictions to `submission/submission.csv` ONLY.
+- Never write a submission to the folder root. Never write to both root and
+  `submission/`. The harness only collects `submission/`.
+- Create the `submission/` directory if it does not exist.
+- Derive submission rows and IDs from `public/test*` or
+  `public/sample_submission*`. Never hardcode row counts, fixed ID ranges, or
+  literal test sizes.
+- The ONLY output of `train.py` is `submission/submission.csv`. Do not serialize
+  the model, write checkpoints, dump intermediate CSVs, or save plots.
+
+## Paths
+- Read inputs from `public/` (e.g. `public/train.csv`, `public/test.csv`,
+  `public/sample_submission.csv`). The same layout exists locally and in Studio.
+- No absolute or machine-specific paths. No reliance on local-only state.
+- Do NOT spam pathing candidates (no list of `Path("public")`,
+  `Path("../public")`, `Path("prepared/public")`, etc.). Use the canonical
+  `public/` path.
+
+## Private data
+- Never read, reference, or hint at the private holdout or `grade.py` path inside
+  `train.py`. No scoring code in `train.py`. Grading happens outside the script.
+
+## Reproducibility
+- Set every seed that affects the result: Python `random`, NumPy, the model
+  library (e.g. `lightgbm`/`xgboost`/torch), and any sampling or fold split.
+- A seeded CPU pipeline must reproduce its score essentially exactly on re-run.
+
+## No hidden failures
+- No `warnings.filterwarnings("ignore")` or `simplefilter("ignore")` anywhere.
+- No blanket `try/except: pass` and no swallowed file/training exceptions.
+- No redirecting stderr to null. Warnings and errors must stay visible.
+
+## Clean artifacts
+- No `__pycache__`, no cache files, no `.DS_Store`, no logs, no notebooks, no
+  virtualenv folders, no scratch or convenience scripts in the final upload.
+- List in `requirements.txt` only the third-party packages `train.py` actually
+  imports. No unused padding, none left out.
+
+## Comments and docstrings
+- `train.py` gets one concise module docstring explaining the approach.
+- Comments are self-contained: no references to past iterations, reviewer
+  feedback, other files by name, or competition-page context.
+- No duplicated comments, no narration of obvious code, no commented-out
+  executable blocks, no obsolete branches labelled old/unused.
+- No placeholder markers anywhere: TODO, FIXME, TBD, "placeholder",
+  "not implemented", "quick hack", "hardcoded for now", "will update".
+- No poorly named variables (`tmp`, `df2`, `x1`) in the final version.
+
+## Data sources (reject cause if violated)
+- Use ONLY files in `public/` plus `description.md`. The benchmarked LLM sees
+  only those, and the solution must play by the same rules.
+- Never read from `raw/` or pull a column/file that did not survive into
+  `public/`. Using raw base files absent from `public/` is an automatic rejection.
+
+## README (now required)
+- A `README.md` is required going forward. It must explain modeling choices and
+  solution development, not pad.
+- Include the real content a reviewer needs: a reasonable baseline noted, the
+  validation scheme, what tuning/ensembling/threshold work was done and its
+  results, any deliberate divergence from a known top solution, real limitations,
+  and the reported validation + final score.
+- If the score is far from the real Kaggle leaderboard, the README must explain
+  what was tried so the reviewer does not assume the task was rushed.
+- Keep it concise and auditable, not a research paper. It is reviewer handoff,
+  removed before client delivery. No slop, no verbosity.

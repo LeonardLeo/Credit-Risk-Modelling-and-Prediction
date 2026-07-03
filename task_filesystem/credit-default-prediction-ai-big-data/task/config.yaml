@@ -1,0 +1,16 @@
+id: credit-default-prediction-ai-big-data
+name: Credit Default Prediction
+competition_type: simple
+awards_medals: true
+prizes: null
+description: mlebench/competitions/credit-default-prediction-ai-big-data/description.md
+
+dataset:
+  answers: credit-default-prediction-ai-big-data/prepared/private/test.csv
+  sample_submission: credit-default-prediction-ai-big-data/prepared/public/sample_submission.csv
+
+grader:
+  name: "F1 score"
+  grade_fn: "mlebench.competitions.credit-default-prediction-ai-big-data.grade:grade"
+
+preparer: "mlebench.competitions.credit-default-prediction-ai-big-data.prepare:prepare"

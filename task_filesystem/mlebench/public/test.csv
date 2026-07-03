@@ -1,0 +1,751 @@
+Id,Home Ownership Profile,Employment Profile,Purpose Profile,Term Profile,Income Level,Credit Score Level,Loan Size Level,Debt Burden Level,Credit History Level,Credit Utilization Level,Open Accounts Level,Credit Issue Level,Income Reporting Profile,Delinquency Reporting Profile,Loan Reporting Profile,Score Anomaly Profile
+103539,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103111,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103121,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101837,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+100100,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104266,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100265,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+100770,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+105878,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106886,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+107147,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+106056,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103073,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+103842,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100663,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+103136,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106643,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101197,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+103631,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106437,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104319,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+103476,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104459,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+106376,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101444,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103449,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106534,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+105322,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+105241,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104308,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103447,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104026,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102341,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+106091,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+106946,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+103207,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100127,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100170,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101522,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100540,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100002,Rent,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+101459,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+101831,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101772,Home Mortgage,5-9 years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104055,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104012,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103820,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+103984,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103664,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103145,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+105761,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106738,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102036,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+100140,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100862,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+105380,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+105611,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+103716,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105718,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105650,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+103990,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+107142,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106648,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100767,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100445,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104029,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100236,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103302,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103983,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103810,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104905,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+101320,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+102409,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105203,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+107159,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+107261,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100280,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101973,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103927,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106727,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+100993,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+101213,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+102215,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+103752,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106870,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103083,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+107162,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106260,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+105179,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+101572,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+103502,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Middle,Middle,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104503,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106072,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101674,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106689,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101080,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107223,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+105223,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+105722,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+100936,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+107153,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+105269,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103498,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101626,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+104916,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101972,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106052,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+102021,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+107120,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101007,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+103370,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104618,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103589,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104239,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102664,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102304,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100031,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+105390,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+106281,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102237,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102982,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100199,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100541,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+103553,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104114,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+100064,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+106530,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107342,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106446,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+101050,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104823,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100533,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104727,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105206,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+103909,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106880,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102366,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107343,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100549,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+107272,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100298,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103408,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105060,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+101953,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105554,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100948,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+101929,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+107180,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100460,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+107490,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+104279,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100968,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+100657,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106176,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102635,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+101858,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101932,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+107264,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101422,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+105827,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+105012,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104304,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102113,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104387,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+104223,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106305,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+106010,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104339,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105014,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+102935,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103151,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100888,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100743,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100781,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+104287,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+105924,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105138,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104028,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100347,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+103777,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100409,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+102508,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100908,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+105780,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104552,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+102794,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101747,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104789,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+102263,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+102209,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101494,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+102839,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106188,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104659,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104023,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104822,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106998,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+103157,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+104138,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+100530,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+101916,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+102250,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104938,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106567,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100075,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104403,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103679,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106051,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+107327,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+106407,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103052,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105591,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+102072,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100339,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+104265,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+100198,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+105914,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101484,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106473,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105425,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104117,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+100757,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101844,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Mixed,Standard,Standard
+102774,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+107292,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+107262,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+105772,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106992,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105692,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+107087,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104594,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+103021,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100525,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+104316,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101665,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+105081,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+102042,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101729,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106755,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104383,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103920,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102643,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106105,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+107076,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Middle,Middle,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103297,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105342,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100627,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101350,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106282,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+107310,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107312,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106633,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+101711,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+104830,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103257,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106420,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+102978,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106849,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101854,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+106778,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104993,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100258,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+103268,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103267,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102233,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105891,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+107453,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+105144,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104183,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100295,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105075,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104514,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+101706,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104996,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100045,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104968,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+102180,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+101511,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106552,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+105408,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104710,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+103018,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+107168,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102219,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+102433,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+102278,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102728,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+100257,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102062,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+107039,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103718,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+105735,Home Mortgage,5-9 years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104495,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+100895,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Lower,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102700,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+100079,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+104486,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106548,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101524,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+103067,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103395,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104828,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105369,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106556,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104092,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104402,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+100609,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101776,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100052,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103387,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+101996,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105000,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+104009,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106364,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105159,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104221,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+103495,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+105384,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105273,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+103108,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101603,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100244,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+105490,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105401,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102244,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+104824,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+101515,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106345,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102494,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Lower,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106495,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+103122,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103444,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102753,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+102396,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103369,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103226,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105546,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+105098,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+105728,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+102937,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103077,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+106775,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106375,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102360,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100572,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100006,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103110,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+107137,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103602,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+105929,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100848,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107319,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102816,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+106656,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106142,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103584,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+107275,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+102754,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+105250,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+101208,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+102940,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+106725,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+105505,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103911,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+104933,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106391,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105837,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+104027,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+102884,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102572,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100281,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+105137,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104098,Home Mortgage,5-9 years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+102992,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+100373,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+103601,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+104572,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+105578,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100331,Rent,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105383,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102293,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101212,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+106000,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104093,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+100677,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104492,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+101874,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101676,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101836,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+103512,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105328,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104684,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+102600,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+106502,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+101238,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103764,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+106792,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102646,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+106842,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+104106,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+105461,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104313,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+106617,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104867,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105306,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Lower,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103150,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+105908,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106465,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+103965,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+101015,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105778,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102261,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+104920,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106044,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103719,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+102459,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+107400,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104875,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+103350,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+100167,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106996,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103227,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+101168,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+101259,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105466,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103409,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+100096,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106185,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100113,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Middle,Middle,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Mixed
+100897,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103430,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102359,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102549,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+105511,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104522,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102138,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+104385,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+106033,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100801,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+106572,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+101909,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106652,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103639,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100098,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103783,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+103531,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107097,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107244,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104500,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+105302,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+102114,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+107449,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106649,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100328,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100476,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101475,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100325,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106940,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103230,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107075,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102109,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106289,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103088,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101125,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101841,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100111,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102621,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105068,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+102211,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101740,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+102554,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+101800,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101611,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+103117,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106794,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101118,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101144,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+104508,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+105392,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105829,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+102996,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106435,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104637,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104258,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100775,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+105565,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102642,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+106286,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105776,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102961,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+106522,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103394,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101071,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106597,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+105624,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103047,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+107311,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101566,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+104300,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+101530,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+102234,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+100004,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107372,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101656,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101425,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+100175,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+104193,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101327,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103986,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+105301,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+105190,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104075,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+100346,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104845,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+102395,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+101719,Home Mortgage,5-9 years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104191,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+106028,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102872,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103195,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+102063,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100859,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+100688,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+106830,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101402,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105411,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+106268,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+106478,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+100351,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104473,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+107472,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105475,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104234,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104272,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103749,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105464,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101735,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106624,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+101157,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+105396,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100160,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104264,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102520,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103586,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104189,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+106016,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102739,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+105792,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102797,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+104582,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102842,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106985,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+106804,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+103309,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103877,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+100852,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+106480,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100176,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100694,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+106270,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100390,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+105588,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101503,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106809,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+103344,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+101826,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Lower,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105969,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104450,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102449,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+100458,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102497,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105122,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105745,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100357,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+105046,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+104909,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102175,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104984,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+103036,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107304,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100374,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100406,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Lower,Often missing,Mostly reported,Standard,Standard
+105551,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+101267,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+104137,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+104350,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+100129,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+100878,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103684,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+107015,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+104428,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+107083,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101634,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+101209,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+105685,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+100074,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101990,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104841,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105820,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103325,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+106355,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+104494,Home Mortgage,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104046,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104127,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+100151,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+103548,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102306,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+107148,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100235,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104838,Rent,5-9 years,Debt consolidation,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103738,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+106126,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+103715,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+101424,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+102899,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106538,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+103401,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+105295,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+107447,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103160,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+103085,Rent,0-1 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103985,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+101669,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+105796,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106607,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104849,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+104780,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Lower,Often missing,Mostly reported,Standard,Standard
+100614,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101187,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+103827,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100922,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+103988,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+101658,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+107434,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+102848,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+101806,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106077,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+102710,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+105670,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+101413,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104622,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+104163,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102151,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+103091,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106081,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+100777,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+105663,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+101138,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100792,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106760,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104616,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+104477,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard
+105385,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+101872,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106491,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+100982,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Mixed,Standard,Standard
+103947,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+100815,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+100095,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106784,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+102049,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+102483,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+106630,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+106069,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102220,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+106312,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103519,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104437,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+102657,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102669,Home Mortgage,5-9 years,Debt consolidation,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Lower,Often missing,Mixed,Standard,Standard
+103426,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+104563,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102124,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+106745,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+106252,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+103748,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+104809,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106911,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+100950,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105340,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+101645,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102965,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103661,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Often inflated
+104570,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+102125,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100252,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102285,Home Mortgage,5-9 years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102830,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103339,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103608,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+104060,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+100059,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102855,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+101140,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Mixed
+103780,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102945,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+100021,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107030,Home Mortgage,10+ years,Debt consolidation,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Lower,Often missing,Mixed,Standard,Standard
+102357,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106802,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+102863,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed
+103421,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+102143,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+106066,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105325,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+107492,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+106893,Rent,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106386,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+107253,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+100931,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+100868,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106307,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+107085,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Lower,Mostly reported,Mostly reported,Standard,Mixed
+106249,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103180,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+105033,Home Mortgage,10+ years,Debt consolidation,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Lower,Often missing,Mixed,Standard,Standard
+104778,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Often capped,Mixed
+100057,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+107456,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+104425,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+107195,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101020,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+104610,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+105976,Rent,5-9 years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+102528,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed
+103863,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+102183,Rent,10+ years,Debt consolidation,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+105222,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105004,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+101838,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Lower,Often missing,Mixed,Standard,Standard
+106110,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+103456,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Lower,Mostly reported,Mixed,Standard,Often inflated
+107112,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+106662,Home Mortgage,10+ years,Debt consolidation,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+101199,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Lower,Mostly reported,Mixed,Standard,Mixed
+103217,Rent,10+ years,Debt consolidation,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+103889,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Standard
+102705,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Often capped,Mixed
+105618,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mixed,Mixed,Often inflated
+101064,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Lower,Mostly reported,Mixed,Standard,Often inflated
+100851,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
+102726,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+107061,Home Mortgage,5-9 years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Lower,Mostly reported,Mixed,Standard,Mixed
+104479,Home Mortgage,10+ years,Debt consolidation,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Lower,Often missing,Mixed,Standard,Standard
+100626,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+106817,Rent,5-9 years,Debt consolidation,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed
+107225,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Lower,Mostly reported,Mostly reported,Standard,Often inflated
+103250,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Lower,Mostly reported,Mostly reported,Often capped,Mixed
+107369,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Lower,Mostly reported,Mostly reported,Standard,Mixed
+104932,Rent,2-4 years,Debt consolidation,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Lower,Mostly reported,Often missing,Standard,Standard
