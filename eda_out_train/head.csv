@@ -1,0 +1,6 @@
+,Id,Home Ownership Profile,Employment Profile,Purpose Profile,Term Profile,Income Level,Credit Score Level,Loan Size Level,Debt Burden Level,Credit History Level,Credit Utilization Level,Open Accounts Level,Credit Issue Level,Income Reporting Profile,Delinquency Reporting Profile,Loan Reporting Profile,Score Anomaly Profile,Credit Default
+0,107054,Home Mortgage,10+ years,Debt consolidation,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Lower,Mostly reported,Mixed,Standard,Mixed,0
+1,105247,Rent,5-9 years,Debt consolidation,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Lower,Mostly reported,Mostly reported,Standard,Mixed,0
+2,103308,Rent,2-4 years,Debt consolidation,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Lower,Often missing,Often missing,Standard,Standard,1
+3,100629,Rent,10+ years,Debt consolidation,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed,0
+4,107341,Home Mortgage,5-9 years,Debt consolidation,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Lower,Mostly reported,Mixed,Often capped,Mixed,0

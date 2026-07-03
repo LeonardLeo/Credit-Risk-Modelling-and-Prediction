@@ -1,0 +1,12 @@
+,Id,Home Ownership Profile,Employment Profile,Purpose Profile,Term Profile,Income Level,Credit Score Level,Loan Size Level,Debt Burden Level,Credit History Level,Credit Utilization Level,Open Accounts Level,Credit Issue Level,Income Reporting Profile,Delinquency Reporting Profile,Loan Reporting Profile,Score Anomaly Profile,Credit Default
+count,6750.0,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750,6750.0
+unique,,2,4,1,2,4,4,3,4,3,3,3,1,2,3,3,3,
+top,,Home Mortgage,10+ years,Debt consolidation,Short Term,Higher,Lower,Higher,Higher,Longer,Higher,Fewer,Lower,Mostly reported,Mixed,Standard,Mixed,
+freq,,4036,4026,6750,5675,1819,1896,2279,1835,2274,2294,3115,6750,5330,5616,5406,3781,
+mean,103746.72829629629,,,,,,,,,,,,,,,,,0.2817777777777778
+std,2165.9574536837936,,,,,,,,,,,,,,,,,0.44989893115461205
+min,100000.0,,,,,,,,,,,,,,,,,0.0
+25%,101866.25,,,,,,,,,,,,,,,,,0.0
+50%,103743.5,,,,,,,,,,,,,,,,,0.0
+75%,105627.75,,,,,,,,,,,,,,,,,1.0
+max,107499.0,,,,,,,,,,,,,,,,,1.0
