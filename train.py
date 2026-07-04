@@ -1,7 +1,7 @@
-"""Credit default prediction with hybrid encoding, logistic regression, and an F1 threshold.
+"""Credit default prediction with ordinal encoding, logistic regression, and an F1 threshold.
 
-Ordered profile bins are ordinal-encoded; the one nominal feature is one-hot encoded.
-A balanced logistic model is fit with stratified out-of-fold validation to tune the
+All usable profile bins are ordinal-encoded with worst-to-best category order. A
+balanced logistic model is fit with stratified out-of-fold validation to tune the
 decision threshold for positive-class F1, then refit on all training rows for test
 predictions.
 """
@@ -14,7 +14,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 from sklearn.model_selection import StratifiedKFold
-from sklearn.preprocessing import OneHotEncoder, OrdinalEncoder
+from sklearn.preprocessing import OrdinalEncoder
 
 SEED = 42
 N_FOLDS = 5
@@ -38,8 +38,8 @@ ORDINAL_ORDERS = {
     "Delinquency Reporting Profile": ["Often missing", "Mixed", "Mostly reported"],
     "Loan Reporting Profile": ["Often capped", "Mixed", "Standard"],
     "Score Anomaly Profile": ["Often inflated", "Mixed", "Standard"],
+    "Home Ownership Profile": ["Home Mortgage", "Rent"],
 }
-NOMINAL_COLUMNS = ["Home Ownership Profile"]
 
 
 def best_f1_threshold(labels: np.ndarray, probabilities: np.ndarray) -> tuple[float, float]:
@@ -62,11 +62,6 @@ def build_encoder(ordinal_columns: list[str]) -> ColumnTransformer:
                     unknown_value=-1,
                 ),
                 ordinal_columns,
-            ),
-            (
-                "nominal",
-                OneHotEncoder(drop="first", handle_unknown="ignore"),
-                NOMINAL_COLUMNS,
             ),
         ]
     )
@@ -122,10 +117,9 @@ def main() -> None:
     X = train[feature_cols].astype(str)
     X_test = test[feature_cols].astype(str)
 
-    # 5. Hybrid encoding: ordinal for ordered bins, one-hot for nominal
+    # 5. Ordinal encoding for all usable categorical features
     print("\n=== Feature encoding ===")
     print(f"Ordinal columns ({len(ordinal_columns)}): {ordinal_columns}")
-    print(f"Nominal columns: {NOMINAL_COLUMNS}")
 
     # 6. Out-of-fold validation: encoder refit per fold, threshold tuned on OOF probabilities
     cv = StratifiedKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
@@ -136,7 +130,7 @@ def main() -> None:
 
     threshold, oof_f1 = best_f1_threshold(labels, oof)
     print("\n=== Validation ===")
-    print(f"Scheme: {N_FOLDS}-fold stratified CV, encoder refit inside each fold")
+    print(f"Scheme: {N_FOLDS}-fold stratified CV, ordinal encoder refit inside each fold")
     print(f"OOF F1={oof_f1:.4f} at threshold={threshold:.3f}")
 
     # 7. Final model on all training data

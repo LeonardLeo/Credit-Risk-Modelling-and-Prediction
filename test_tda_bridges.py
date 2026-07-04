@@ -12,7 +12,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 from sklearn.model_selection import StratifiedKFold
 from sklearn.neighbors import NearestNeighbors
-from sklearn.preprocessing import MinMaxScaler, OneHotEncoder, OrdinalEncoder
+from sklearn.preprocessing import MinMaxScaler, OrdinalEncoder
 
 SEED = 42
 N_FOLDS = 5
@@ -35,8 +35,8 @@ ORDINAL_ORDERS = {
     "Delinquency Reporting Profile": ["Often missing", "Mixed", "Mostly reported"],
     "Loan Reporting Profile": ["Often capped", "Mixed", "Standard"],
     "Score Anomaly Profile": ["Often inflated", "Mixed", "Standard"],
+    "Home Ownership Profile": ["Home Mortgage", "Rent"],
 }
-NOMINAL_COLUMNS = ["Home Ownership Profile"]
 CONSTANT_COLUMNS = ["Purpose Profile", "Credit Issue Level"]
 
 
@@ -52,7 +52,6 @@ def build_encoder(ordinal_columns: list[str]) -> ColumnTransformer:
                 ),
                 ordinal_columns,
             ),
-            ("nominal", OneHotEncoder(drop="first", handle_unknown="ignore"), NOMINAL_COLUMNS),
         ]
     )
 
@@ -163,8 +162,8 @@ def main() -> None:
         ("A: local-cloud barcode classifier", oof_a),
         ("B: PCA + local barcode features", oof_b),
         ("C: prototype distance in barcode space", oof_c),
-        ("Baseline: hybrid logistic (no TDA)", oof_base),
-        ("Reference: train_2 hybrid logistic OOF", None),
+        ("Baseline: ordinal logistic (no TDA)", oof_base),
+        ("Reference: prior one-hot hybrid OOF", None),
     ]:
         if oof is None:
             results.append((name, 0.4641, 0.400))

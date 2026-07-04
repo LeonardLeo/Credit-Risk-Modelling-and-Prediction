@@ -1,8 +1,7 @@
 """Barcode-statistics (persistent homology) pipeline for credit default, bag level.
 
-Follows the source flow: hybrid-encode the features (ordinal for the ranked bins,
-one-hot for the nominal one), MinMax-scale, reduce with PCA, split into the default
-and non-default point clouds, balance by undersampling the majority, then draw many
+Follows the source flow: ordinal-encode all usable profile bins, MinMax-scale, reduce
+with PCA, split into the default and non-default point clouds, balance by undersampling the majority, then draw many
 random landmark subsamples per class. Each subsample is summarized by twelve barcode
 statistics of its H0 and H1 persistence diagrams, and classifiers are trained to
 label a subsample by its class. This is the method's native task; turning it into a
@@ -18,7 +17,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 from sklearn.neighbors import KNeighborsClassifier
-from sklearn.preprocessing import MinMaxScaler, OneHotEncoder, OrdinalEncoder
+from sklearn.preprocessing import MinMaxScaler, OrdinalEncoder
 from sklearn.svm import SVC
 from xgboost import XGBClassifier
 
@@ -46,8 +45,8 @@ ORDINAL_ORDERS = {
     "Delinquency Reporting Profile": ["Often missing", "Mixed", "Mostly reported"],
     "Loan Reporting Profile": ["Often capped", "Mixed", "Standard"],
     "Score Anomaly Profile": ["Often inflated", "Mixed", "Standard"],
+    "Home Ownership Profile": ["Home Mortgage", "Rent"],
 }
-NOMINAL_COLUMNS = ["Home Ownership Profile"]
 
 
 def build_encoder(ordinal_columns: list[str]) -> ColumnTransformer:
@@ -62,7 +61,6 @@ def build_encoder(ordinal_columns: list[str]) -> ColumnTransformer:
                 ),
                 ordinal_columns,
             ),
-            ("nominal", OneHotEncoder(drop="first", handle_unknown="ignore"), NOMINAL_COLUMNS),
         ]
     )
 
