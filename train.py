@@ -7,6 +7,7 @@ predictions.
 """
 
 from pathlib import Path
+import random
 
 import numpy as np
 import pandas as pd
@@ -84,7 +85,7 @@ def run_eda(train: pd.DataFrame, feature_cols: list[str]) -> None:
     active_cols = [col for col in feature_cols if col not in constant_cols]
     profile_count = train.groupby(active_cols, dropna=False).ngroups
 
-    print("=== Exploratory summary ===")
+    print("Exploratory summary")
     print(f"Train rows: {len(train)}, features: {len(feature_cols)}")
     print(f"Class balance: {negatives} non-default, {positives} default ({labels.mean():.3f} positive rate)")
     print(f"Constant columns dropped: {constant_cols or 'none'}")
@@ -93,6 +94,7 @@ def run_eda(train: pd.DataFrame, feature_cols: list[str]) -> None:
 
 
 def main() -> None:
+    random.seed(SEED)
     np.random.seed(SEED)
 
     # 1. Load data
@@ -118,7 +120,7 @@ def main() -> None:
     X_test = test[feature_cols].astype(str)
 
     # 5. Ordinal encoding for all usable categorical features
-    print("\n=== Feature encoding ===")
+    print("\nFeature encoding")
     print(f"Ordinal columns ({len(ordinal_columns)}): {ordinal_columns}")
 
     # 6. Out-of-fold validation: encoder refit per fold, threshold tuned on OOF probabilities
@@ -129,7 +131,7 @@ def main() -> None:
         oof[valid_idx] = model.predict_proba(encoder.transform(X.iloc[valid_idx]))[:, 1]
 
     threshold, oof_f1 = best_f1_threshold(labels, oof)
-    print("\n=== Validation ===")
+    print("\nValidation")
     print(f"Scheme: {N_FOLDS}-fold stratified CV, ordinal encoder refit inside each fold")
     print(f"OOF F1={oof_f1:.4f} at threshold={threshold:.3f}")
 
@@ -143,7 +145,7 @@ def main() -> None:
     submission[TARGET_COL] = predictions
     SUBMISSION_PATH.parent.mkdir(exist_ok=True)
     submission.to_csv(SUBMISSION_PATH, index=False)
-    print("\n=== Submission ===")
+    print("\nSubmission")
     print(f"Wrote {SUBMISSION_PATH}")
     print(f"Test positive rate: {predictions.mean():.4f}")
 

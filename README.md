@@ -4,15 +4,15 @@ Binary classification on anonymized loan applicant profiles. The task metric is 
 
 ## Solution
 
-`train.py` drops two constant columns, ordinal-encodes all 14 usable profile bins (worst-to-best order, including `Home Ownership Profile` as Home Mortgage then Rent), and fits a balanced logistic regression. A decision threshold is tuned on out-of-fold probabilities, then the model is refit on all training rows to label the test set.
+`train.py` drops two constant columns, ordinal-encodes all 14 usable profile bins (worst-to-best order, including `Home Ownership Profile` as Home Mortgage then Rent), and fits a balanced logistic regression. A decision threshold is tuned on out-of-fold probabilities, then the model is refit on all training rows to label the test set. The script makes no network calls and loads no external model weights.
 
 ## Baseline and ceiling
 
-Before modeling, EDA in the script prints class balance (28% default rate), the two constant features, and 88 distinct profile combinations across 6,750 rows. Predicting all defaults gives F1 0.440. Grouping on all 14 usable features and using each group's default rate as a score reaches about 0.462-0.464 out of fold; that is effectively the ceiling for these columns. Joint feature variance explains roughly 5% of the target.
+Before modeling, EDA in the script prints class balance (28% default rate), the two constant features, and 88 distinct profile combinations across 6,750 rows. Predicting all defaults gives F1 0.440. Grouping on all 14 usable features and using each group's default rate as a score reaches about 0.462 to 0.464 out of fold; that is effectively the ceiling for these columns. Joint feature variance explains roughly 5% of the target.
 
 ## Validation
 
-Five-fold stratified cross-validation with `random_state=42`. The ordinal encoder is refit inside each fold. Out-of-fold probabilities are pooled and scanned for the F1-maximizing threshold on `[0.05, 0.95)` in steps of 0.005. Reported validation score: **OOF F1 0.464** at threshold **0.400**. No private holdout score is available locally.
+Five-fold stratified cross-validation with `random_state=42`. The ordinal encoder is refit inside each fold. Out-of-fold probabilities are pooled and scanned for the F1-maximizing threshold on `[0.05, 0.95)` in steps of 0.005; the winning value is used for test predictions (not hard-coded). Reported validation score: OOF F1 0.464 at threshold 0.400. No private holdout score is available locally.
 
 Threshold tuning on pooled OOF is mildly optimistic. The test set has 750 rows, so the graded F1 can move by more than the gap between candidates here.
 
@@ -26,21 +26,15 @@ Selection rule: among honest per-applicant out-of-fold scores (5-fold stratified
 | LightGBM / XGBoost (tuned variants) | 0.460-0.461 | Early-stop at ~5 trees |
 | Full-profile group-mean lookup | 0.462 | OOF default rate per 14-feature combination |
 | TDA bridge B (PCA + local barcodes) | 0.463 | Did not beat logistic |
-| **Ordinal logistic (shipped)** | **0.464** | `class_weight="balanced"`, threshold 0.400 |
+| Ordinal logistic (final) | 0.464 | `class_weight="balanced"`, threshold from OOF sweep |
 
-A separate screening pass over 60 configurations (5 models x 4 scalers x 3 selectors, with ADASYN) also topped out near 0.465 OOF; the best screened row was logistic regression, within noise of the final pipeline. Tree models and the profile lookup do not beat logistic on this metric. Logistic is at the feature ceiling, runs in seconds on CPU, and needs only the three packages in `requirements.txt`.
-
-## Modeling choices
-
-All features are ordinal-encoded; `Home Ownership Profile` was initially one-hot but moved to ordinal (Home Mortgage before Rent by default rate) with no change in OOF F1.
-
-`class_weight="balanced"` handles the 72/28 class split. The tuned threshold is well below 0.5, which is normal when optimizing F1 on a minority positive class with weak features.
+Development path to the final script: (1) profile lookup established the ~0.46 ceiling; (2) gradient boosting and a 60-configuration screening pass (models, scalers, selectors, ADASYN) did not beat logistic; (3) a persistent-homology barcode pipeline reached high accuracy on landmark subsamples but did not improve per-applicant OOF; (4) the final `train.py` keeps ordinal encoding plus balanced logistic regression as the top honest per-row score.
 
 ## Other work (not in `train.py`)
 
 A multi-model screening pipeline (ADASYN, scalers, selectors, randomized LightGBM) produced no gain above ~0.46 and was dropped.
 
-A persistent-homology barcode pipeline was reproduced faithfully (ordinal encode, MinMax, PCA, balanced landmark subsamples at 60%, `ripser` H0/H1 barcodes, shuffled combined dataset). Classifying those barcode rows reached F1 0.90-0.98, but that task labels which class a large same-class subsample came from, not individual applicants. Three per-row bridges (local barcode classifier, PCA plus barcodes, prototype distance) scored 0.440-0.463 OOF and did not beat the logistic model.
+A persistent-homology barcode pipeline was reproduced (ordinal encode, MinMax, PCA, balanced landmark subsamples at 60%, `ripser` H0/H1 barcodes, shuffled combined dataset). Classifying those barcode rows reached F1 0.90-0.98, but that task labels which class a large same-class subsample came from, not individual applicants. Three per-row bridges scored 0.440-0.463 OOF and did not beat logistic.
 
 ## Limitations
 
