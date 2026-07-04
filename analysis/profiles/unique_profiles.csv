@@ -1,0 +1,89 @@
+Home Ownership Profile,Employment Profile,Term Profile,Income Level,Credit Score Level,Loan Size Level,Debt Burden Level,Credit History Level,Credit Utilization Level,Open Accounts Level,Income Reporting Profile,Delinquency Reporting Profile,Loan Reporting Profile,Score Anomaly Profile,count,defaults,default_rate
+Rent,2-4 years,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Standard,274,74,0.27
+Rent,2-4 years,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Mostly reported,Often missing,Standard,Standard,260,54,0.208
+Rent,2-4 years,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Middle,Fewer,Often missing,Mixed,Standard,Standard,139,39,0.281
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Mostly reported,Mixed,Mixed,Often inflated,137,47,0.343
+Rent,2-4 years,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Often missing,Often missing,Standard,Standard,137,37,0.27
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Mostly reported,Mixed,Standard,Mixed,136,38,0.279
+Home Mortgage,10+ years,Short Term,Higher,Lower,Higher,Middle,Longer,Higher,More,Mostly reported,Mixed,Often capped,Mixed,136,12,0.088
+Home Mortgage,10+ years,Long Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Often missing,Mixed,Standard,Standard,136,67,0.493
+Home Mortgage,10+ years,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Mostly reported,Mixed,Standard,Mixed,74,27,0.365
+Home Mortgage,10+ years,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Mostly reported,Mostly reported,Standard,Often inflated,73,26,0.356
+Rent,5-9 years,Short Term,Middle,Higher,Higher,Middle,Typical,Middle,Fewer,Mostly reported,Mixed,Often capped,Mixed,73,13,0.178
+Home Mortgage,5-9 years,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Mostly reported,Mixed,Often capped,Mixed,72,18,0.25
+Home Mortgage,10+ years,Short Term,Higher,Middle,Middle,Middle,Typical,Lower,More,Mostly reported,Mixed,Standard,Mixed,72,21,0.292
+Rent,2-4 years,Short Term,Lower,Higher,Lower,Middle,Shorter,Higher,Fewer,Mostly reported,Mixed,Standard,Mixed,72,14,0.194
+Rent,10+ years,Short Term,Lower,Middle,Lower,Higher,Typical,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,71,24,0.338
+Rent,5-9 years,Short Term,Lower,Higher,Lower,Higher,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,70,20,0.286
+Rent,2-4 years,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Lower,Fewer,Often missing,Mixed,Standard,Standard,70,20,0.286
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Often missing,Mixed,Standard,Standard,70,21,0.3
+Home Mortgage,5-9 years,Short Term,Middle,Middle,Middle,Middle,Shorter,Lower,Typical,Mostly reported,Mostly reported,Standard,Mixed,70,17,0.243
+Home Mortgage,5-9 years,Short Term,Higher,Lower,Middle,Higher,Longer,Middle,More,Mostly reported,Mixed,Standard,Mixed,70,26,0.371
+Home Mortgage,10+ years,Short Term,Middle,Lower,Middle,Lower,Typical,Higher,Fewer,Mostly reported,Mixed,Standard,Mixed,70,18,0.257
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Higher,Longer,Lower,Typical,Mostly reported,Mixed,Standard,Mixed,70,11,0.157
+Home Mortgage,10+ years,Short Term,Middle,Lower,Middle,Higher,Typical,Lower,More,Mostly reported,Mixed,Standard,Often inflated,70,31,0.443
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Middle,Longer,Middle,More,Mostly reported,Mixed,Standard,Mixed,70,22,0.314
+Rent,5-9 years,Short Term,Lower,Higher,Lower,Higher,Typical,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,70,18,0.257
+Rent,5-9 years,Short Term,Middle,Middle,Middle,Middle,Typical,Middle,More,Mostly reported,Mostly reported,Standard,Mixed,70,22,0.314
+Rent,5-9 years,Short Term,Lower,Middle,Lower,Middle,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,70,25,0.357
+Rent,10+ years,Short Term,Unknown,Unknown,Middle,Unknown,Typical,Higher,Typical,Often missing,Mixed,Standard,Standard,69,22,0.319
+Home Mortgage,5-9 years,Short Term,Middle,Higher,Higher,Higher,Typical,Lower,More,Mostly reported,Mixed,Often capped,Mixed,69,3,0.043
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Often missing,Mixed,Standard,Standard,69,23,0.333
+Rent,0-1 years,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Middle,Fewer,Often missing,Mixed,Standard,Standard,69,21,0.304
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,More,Often missing,Mixed,Standard,Standard,69,31,0.449
+Home Mortgage,10+ years,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,Typical,Mostly reported,Mixed,Often capped,Mixed,69,10,0.145
+Rent,10+ years,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,68,17,0.25
+Home Mortgage,5-9 years,Short Term,Unknown,Unknown,Middle,Unknown,Shorter,Middle,More,Often missing,Mixed,Standard,Standard,68,30,0.441
+Rent,10+ years,Short Term,Lower,Higher,Lower,Lower,Shorter,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,68,20,0.294
+Home Mortgage,10+ years,Short Term,Middle,Higher,Higher,Middle,Longer,Middle,Typical,Mostly reported,Mixed,Often capped,Mixed,68,6,0.088
+Home Mortgage,5-9 years,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,Typical,Often missing,Mixed,Standard,Standard,68,13,0.191
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Mostly reported,Mixed,Standard,Often inflated,68,30,0.441
+Home Mortgage,5-9 years,Short Term,Middle,Higher,Higher,Middle,Longer,Lower,Typical,Mostly reported,Mixed,Often capped,Mixed,68,9,0.132
+Rent,2-4 years,Short Term,Lower,Higher,Lower,Middle,Shorter,Lower,Fewer,Mostly reported,Often missing,Standard,Standard,68,17,0.25
+Rent,10+ years,Short Term,Middle,Middle,Middle,Higher,Shorter,Higher,Fewer,Mostly reported,Mixed,Standard,Mixed,68,24,0.353
+Rent,2-4 years,Short Term,Unknown,Unknown,Lower,Unknown,Shorter,Higher,Fewer,Often missing,Mixed,Standard,Standard,68,12,0.176
+Rent,10+ years,Short Term,Middle,Middle,Middle,Middle,Typical,Higher,Fewer,Mostly reported,Mixed,Standard,Standard,68,19,0.279
+Rent,5-9 years,Short Term,Lower,Lower,Middle,Higher,Typical,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,68,16,0.235
+Rent,5-9 years,Short Term,Lower,Middle,Lower,Middle,Typical,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,68,14,0.206
+Home Mortgage,10+ years,Short Term,Middle,Lower,Middle,Higher,Typical,Higher,Typical,Mostly reported,Mixed,Standard,Often inflated,67,36,0.537
+Home Mortgage,10+ years,Short Term,Middle,Lower,Middle,Middle,Longer,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,67,25,0.373
+Rent,5-9 years,Short Term,Lower,Higher,Lower,Higher,Shorter,Middle,Fewer,Mostly reported,Mixed,Standard,Standard,67,20,0.299
+Home Mortgage,10+ years,Long Term,Higher,Lower,Middle,Higher,Typical,Higher,Typical,Mostly reported,Mixed,Standard,Often inflated,67,30,0.448
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Middle,Typical,Higher,Fewer,Mostly reported,Mixed,Often capped,Mixed,67,16,0.239
+Home Mortgage,10+ years,Short Term,Higher,Middle,Higher,Middle,Longer,Middle,Typical,Mostly reported,Mixed,Often capped,Mixed,67,8,0.119
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,More,Mostly reported,Mixed,Mixed,Mixed,67,17,0.254
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Higher,Typical,Higher,More,Mostly reported,Mixed,Standard,Mixed,67,19,0.284
+Rent,10+ years,Short Term,Lower,Higher,Lower,Middle,Shorter,Middle,Fewer,Mostly reported,Mixed,Standard,Standard,67,19,0.284
+Rent,10+ years,Short Term,Unknown,Unknown,Lower,Unknown,Typical,Higher,Fewer,Often missing,Mixed,Standard,Standard,67,20,0.299
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Middle,Shorter,Middle,Typical,Mostly reported,Mixed,Standard,Mixed,67,19,0.284
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,More,Mostly reported,Mixed,Standard,Mixed,67,13,0.194
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,More,Mostly reported,Mixed,Standard,Often inflated,67,22,0.328
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Higher,Typical,Middle,Typical,Mostly reported,Mixed,Standard,Mixed,67,26,0.388
+Home Mortgage,5-9 years,Short Term,Lower,Lower,Lower,Higher,Typical,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,67,19,0.284
+Home Mortgage,5-9 years,Short Term,Middle,Middle,Middle,Middle,Longer,Middle,Typical,Mostly reported,Mostly reported,Standard,Mixed,67,17,0.254
+Home Mortgage,10+ years,Short Term,Middle,Lower,Higher,Middle,Typical,Lower,Typical,Mostly reported,Mixed,Often capped,Often inflated,67,18,0.269
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Higher,Unknown,Longer,Higher,Typical,Often missing,Mixed,Standard,Standard,66,39,0.591
+Home Mortgage,10+ years,Short Term,Higher,Middle,Higher,Lower,Longer,Higher,More,Mostly reported,Mostly reported,Often capped,Mixed,66,7,0.106
+Rent,5-9 years,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,66,18,0.273
+Rent,10+ years,Short Term,Lower,Middle,Middle,Higher,Typical,Middle,Fewer,Mostly reported,Mixed,Standard,Mixed,66,22,0.333
+Rent,10+ years,Short Term,Middle,Middle,Lower,Lower,Shorter,Higher,Fewer,Mostly reported,Mostly reported,Standard,Mixed,66,16,0.242
+Home Mortgage,5-9 years,Long Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Mostly reported,Mixed,Standard,Mixed,66,25,0.379
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Higher,Longer,Middle,Typical,Mostly reported,Mixed,Standard,Mixed,66,20,0.303
+Home Mortgage,5-9 years,Short Term,Lower,Middle,Lower,Lower,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,66,15,0.227
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Mostly reported,Mostly reported,Standard,Often inflated,65,28,0.431
+Rent,2-4 years,Short Term,Lower,Higher,Middle,Middle,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Mixed,65,23,0.354
+Home Mortgage,10+ years,Short Term,Higher,Lower,Higher,Lower,Longer,Higher,More,Mostly reported,Mixed,Often capped,Mixed,65,4,0.062
+Home Mortgage,10+ years,Long Term,Higher,Lower,Higher,Higher,Longer,Higher,Typical,Mostly reported,Mixed,Standard,Mixed,65,22,0.338
+Rent,5-9 years,Short Term,Middle,Middle,Higher,Lower,Shorter,Lower,Fewer,Mostly reported,Mixed,Often capped,Mixed,65,10,0.154
+Home Mortgage,10+ years,Short Term,Higher,Higher,Higher,Lower,Longer,Higher,More,Mostly reported,Mixed,Often capped,Mixed,65,7,0.108
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Higher,Typical,Often missing,Mostly reported,Standard,Standard,64,24,0.375
+Home Mortgage,10+ years,Short Term,Higher,Lower,Middle,Higher,Typical,Higher,More,Mostly reported,Mostly reported,Standard,Mixed,64,28,0.438
+Home Mortgage,10+ years,Long Term,Lower,Higher,Higher,Lower,Longer,Middle,More,Often missing,Mixed,Standard,Standard,64,24,0.375
+Rent,5-9 years,Short Term,Lower,Higher,Lower,Lower,Shorter,Lower,Fewer,Mostly reported,Mixed,Standard,Standard,64,10,0.156
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Lower,More,Often missing,Mostly reported,Standard,Standard,64,17,0.266
+Home Mortgage,10+ years,Short Term,Middle,Middle,Higher,Lower,Typical,Lower,Fewer,Mostly reported,Mixed,Often capped,Mixed,63,9,0.143
+Home Mortgage,10+ years,Short Term,Higher,Lower,Higher,Higher,Typical,Middle,Typical,Mostly reported,Mixed,Standard,Mixed,63,24,0.381
+Rent,10+ years,Short Term,Middle,Middle,Middle,Middle,Typical,Lower,Typical,Mostly reported,Mixed,Standard,Mixed,63,24,0.381
+Home Mortgage,10+ years,Short Term,Unknown,Unknown,Middle,Unknown,Longer,Middle,More,Often missing,Mixed,Standard,Standard,63,16,0.254
+Home Mortgage,10+ years,Short Term,Middle,Middle,Middle,Lower,Shorter,Higher,Fewer,Mostly reported,Mixed,Standard,Mixed,61,14,0.23
+Home Mortgage,10+ years,Short Term,Higher,Higher,Higher,Lower,Longer,Lower,Typical,Mostly reported,Mixed,Often capped,Mixed,60,13,0.217
