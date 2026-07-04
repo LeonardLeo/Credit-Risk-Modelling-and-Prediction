@@ -23,7 +23,6 @@ Selection rule: among honest per-applicant out-of-fold scores (5-fold stratified
 | Candidate | OOF F1 | Notes |
 |-----------|--------|-------|
 | All-ones baseline | 0.440 | Predict default for every row |
-| Qwen Studio LightGBM | 0.459 | Ordinal maps + label encoding |
 | LightGBM / XGBoost (tuned variants) | 0.460-0.461 | Early-stop at ~5 trees |
 | Full-profile group-mean lookup | 0.462 | OOF default rate per 14-feature combination |
 | TDA bridge B (PCA + local barcodes) | 0.463 | Did not beat logistic |
