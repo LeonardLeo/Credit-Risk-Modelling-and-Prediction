@@ -1,73 +1,49 @@
 # Credit Default Prediction
 
-Predict whether each anonymized loan applicant profile in `public/test.csv` will default. The task is binary classification scored on positive-class F1; submissions are hard labels in `Credit Default`.
+Binary classification on anonymized loan applicant profiles. The task metric is positive-class F1; the submission is hard labels in `Credit Default`.
 
-## Approach
+## Solution
 
-The final model is a balanced logistic regression on hybrid-encoded categorical features:
+`train.py` drops two constant columns, hybrid-encodes the remaining categoricals (ordinal for 13 ordered bins, one-hot for `Home Ownership Profile`), and fits a balanced logistic regression. A decision threshold is tuned on out-of-fold probabilities, then the model is refit on all training rows to label the test set.
 
-- **Ordinal encoding** for 13 ordered profile bins (worst-to-best category lists preserve ranking).
-- **One-hot encoding** (`drop="first"`) for `Home Ownership Profile`, the only unordered feature.
-- **Constant columns dropped:** `Purpose Profile` and `Credit Issue Level` (single value in train).
+## Baseline and ceiling
 
-The decision threshold is tuned on out-of-fold probabilities from 5-fold stratified CV, with the encoder refit inside each fold. The model is then refit on all training rows before predicting test labels.
+Before modeling, EDA in the script prints class balance (28% default rate), the two constant features, and 88 distinct profile combinations across 6,750 rows. Predicting all defaults gives F1 0.440. Grouping on all 14 usable features and using each group's default rate as a score reaches about 0.462-0.464 out of fold; that is effectively the ceiling for these columns. Joint feature variance explains roughly 5% of the target.
 
-## Validation and scores
+## Validation
 
-| Method | OOF F1 | Notes |
-|--------|--------|-------|
-| All-ones baseline | 0.440 | Predict default for every row |
-| Qwen Studio LightGBM | 0.459 | Ordinal maps + label encoding, 5-fold CV |
-| Full-profile group-mean lookup | 0.462 | OOF default rate per 14-feature combination |
-| **Final: hybrid logistic** | **0.464** | This submission |
-| LightGBM variants (native cat, target-encoded) | 0.460–0.461 | Early-stop at ~5 trees |
-| TDA per-row bridges (A/B/C) | 0.440–0.463 | See below |
+Five-fold stratified cross-validation with `random_state=42`. The hybrid encoder is refit inside each fold. Out-of-fold probabilities are pooled and scanned for the F1-maximizing threshold on `[0.05, 0.95)` in steps of 0.005. Reported validation score: **OOF F1 0.464** at threshold **0.400**. No private holdout score is available locally.
 
-Reported OOF F1 is from 5-fold stratified CV with `random_state=42`. Threshold selection on pooled OOF is mildly optimistic; expect some test-set wobble on 750 rows.
+Threshold tuning on pooled OOF is mildly optimistic. The test set has 750 rows, so the graded F1 can move by more than the gap between candidates here.
 
-## Why this model
+## Modeling choices
 
-**Ceiling analysis.** After dropping two constant columns, the 14 usable features form only **88 distinct profile combinations** covering all 6,750 train and 750 test rows. Grouping on all features jointly explains about **5%** of target variance. In-sample full-profile lookup peaks near F1 0.473; honest OOF sits around 0.462–0.464. Gradient boosting (LightGBM, XGBoost) early-stops after a handful of trees because the signal is already captured by main effects.
+LightGBM (including the Studio benchmark at OOF 0.459) and other tree models early-stop after a handful of trees and sit near 0.46. A full-profile lookup and pure one-hot logistic tie the hybrid model at ~0.464. Logistic regression on hybrid encoding is kept: it is at the ceiling, fast, and the ordinal maps match the feature semantics.
 
-**Encoding choice.** Pure one-hot logistic reached the same OOF F1 (0.464). Hybrid encoding is kept because it is the principled representation of ordered bins and matches the exploratory workflow.
+`class_weight="balanced"` handles the 72/28 class split. The tuned threshold is well below 0.5, which is normal when optimizing F1 on a minority positive class with weak features.
 
-**F1 threshold.** The tuned threshold (~0.35–0.40) is far below 0.5, which is expected when optimizing recall on a 28% positive class under a weak feature set.
+## Other work (not in `train.py`)
 
-## Experiments not shipped
+A multi-model screening pipeline (ADASYN, scalers, selectors, randomized LightGBM) produced no gain above ~0.46 and was dropped.
 
-Work was done in separate scripts; only `train.py` is the graded entry point.
-
-**Heavy screening pipeline** (`train_2.py`, retired): 60 configurations (scalers × selectors × models), ADASYN, randomized LightGBM search. All candidates tied near 0.46 OOF; none beat the logistic model. ADASYN on encoded categoricals and double imbalance correction were methodologically flawed.
-
-**Topological data analysis** (`train_tda.py`, `test_tda_bridges.py`): Faithful reproduction of a persistent-homology barcode pipeline (hybrid encode → MinMax → PCA → class balancing → 60% landmark sets → `ripser` H0/H1 barcodes → shuffle → train). On combined barcode statistics, bag-level F1 reached 0.90–0.98. That task classifies which **class distribution** a large same-class subsample came from, not individual applicants.
-
-Per-applicant bridges tested with honest 5-fold OOF:
-
-| Bridge | OOF F1 |
-|--------|--------|
-| A: local neighborhood barcodes → classifier | 0.440 |
-| B: PCA + local barcode features | 0.463 |
-| C: distance to class barcode prototypes | 0.000 |
-
-Option C failed because row-level neighborhood prototypes are nearly identical across classes (distance scores ~10⁻⁹). TDA validates class-shape separation at subsample scale but does not improve per-row F1 on this capped dataset.
-
-**Profile lookup** (earlier `train.py`): OOF group-mean default rate over the full feature tuple. Slightly below hybrid logistic; retained as a ceiling reference.
+A persistent-homology barcode pipeline was reproduced faithfully (hybrid encode, MinMax, PCA, balanced landmark subsamples at 60%, `ripser` H0/H1 barcodes, shuffled combined dataset). Classifying those barcode rows reached F1 0.90-0.98, but that task labels which class a large same-class subsample came from, not individual applicants. Three per-row bridges (local barcode classifier, PCA plus barcodes, prototype distance) scored 0.440-0.463 OOF and did not beat the logistic model.
 
 ## Limitations
 
-- Visible features explain little variance; leaderboard spread (roughly 0.46–0.54 on 750 test rows) is largely sampling noise around a ~0.46 expectation.
-- No private holdout score is available locally.
-- `Id` was checked for leakage (zero train/test overlap, flat target rate across Id blocks); it carries no signal.
+The feature set is capped: 88 recurring profiles, weak separation within each profile, and no `Id` leakage (checked). Leaderboard scores on 750 rows span roughly 0.46-0.54; values above the ~0.47 in-sample lookup ceiling are likely test-set variance, not a stronger model.
 
 ## Run
 
+Python 3.11. From a clean environment:
+
 ```bash
+python -m venv .venv
+.venv\Scripts\activate        # Windows
 pip install -r requirements.txt
+pip check
 python train.py
 ```
 
-Output: `submission/submission.csv` only.
+On Linux/macOS, activate with `source .venv/bin/activate`.
 
-## Requirements
-
-Python 3.11. Dependencies: `numpy`, `pandas`, `scikit-learn` (pinned in `requirements.txt`).
+Output: `submission/submission.csv` only. Verified in a local Python 3.11 venv with `pip check` passing.
