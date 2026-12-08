@@ -98,6 +98,17 @@ The first verified nested evaluation found modest separation between the two out
 
 These results are from the [verified run](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions/runs/48101576584), before the separate calibration diagnostics were introduced. They describe the raw scores and fold-specific decisions. The simpler ordinal representation remains the default; topological features did not consistently improve individual prediction. Fresh results are generated when the project is run.
 
+A subsequent [verified probability evaluation](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions/runs/48103364401) returned the following Brier scores (lower is better):
+
+| Model | Row, calibrated | Unseen profile, calibrated |
+| --- | ---: | ---: |
+| Ordinal logistic | 0.1963 | 0.1973 |
+| Categorical logistic | 0.1967 | 0.1983 |
+| Topological features | 0.1963 | 0.1979 |
+| Training prevalence reference | 0.2024 | 0.2024 |
+
+The ordinal model's unadjusted row Brier score was 0.2406. Calibration improved the score, but the advantage over the prevalence reference was small. These are internal validation results, not external lending performance.
+
 The profile-group analysis is particularly important because random row splits can put identical profile descriptions in both training and validation. Even group-based validation cannot establish performance on a new lender, geography or time period.
 
 Read [methodology and limitations](docs/methodology.md) for the full evaluation design and [topological research](docs/topology.md) for the scope of that investigation.

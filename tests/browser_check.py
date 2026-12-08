@@ -39,6 +39,11 @@ def main():
                         assert (path.parent / href).is_file(), href
                 else:
                     assert page.locator(".diagnostic").count() == 8, name
+                    profile = page.locator(".profile-chart")
+                    assert profile.count() == 1
+                    if device == "mobile":
+                        assert profile.evaluate("(el) => el.scrollWidth > el.clientWidth")
+                        assert page.locator(".mobile-chart-note").is_visible()
                     for control in page.locator("[data-explorer]").all():
                         slider = control.locator("input")
                         slider.focus()
