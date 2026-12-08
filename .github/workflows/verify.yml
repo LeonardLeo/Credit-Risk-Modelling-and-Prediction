@@ -21,11 +21,15 @@ jobs:
       - run: python train.py --model categorical --output outputs/categorical
       - run: python train.py --model topology --output outputs/topology
       - run: python -m credit_risk.compare outputs
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser_check.py
       - uses: actions/upload-artifact@v4
         with:
           name: credit-risk-reports
           path: |
             outputs/comparison.html
+            outputs/screenshots/*.png
             outputs/**/report.html
             outputs/**/metrics.json
           if-no-files-found: error

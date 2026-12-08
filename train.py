@@ -1,6 +1,7 @@
 """Run the complete credit default research pipeline."""
 import argparse
 import json
+import hashlib
 from pathlib import Path
 
 import joblib
@@ -23,7 +24,9 @@ def run(data_dir: Path, output: Path, kind: str = "ordinal"):
         "model": kind, "seed": SEED, "outer_folds": 5, "inner_folds": 4,
         "data": {"labelled": len(train), "unlabelled": len(unlabelled),
                  "defaults": int(y.sum()), "default_rate": float(y.mean()),
-                 "distinct_profiles": len(profiles)},
+                 "distinct_profiles": len(profiles),
+                 "labelled_sha256": hashlib.sha256((data_dir / "train.csv").read_bytes()).hexdigest(),
+                 "unlabelled_sha256": hashlib.sha256((data_dir / "unlabelled.csv").read_bytes()).hexdigest()},
         "validation": {},
     }
     validation_frames = []

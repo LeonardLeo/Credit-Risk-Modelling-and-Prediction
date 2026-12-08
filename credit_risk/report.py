@@ -40,7 +40,7 @@ def render_report(path: Path, metrics, profiles, features, effects):
         folds = table(["Fold", "Records", "Threshold", "F1", "ROC AUC"],
                       [[f["fold"], f["records"], f'{f["threshold"]:.3f}', f'{f["f1"]:.3f}', f'{f["roc_auc"]:.3f}']
                        for f in section["folds"]])
-        panels.append(f"<section><h2>{title}</h2><p>{description}</p><div class='twocol'><div>{bars([(label,m[key]) for label,key in zip(labels,keys)])}</div>"
+        panels.append(f"<section id='{name}'><h2>{title}</h2><p>{description}</p><div class='twocol'><div>{bars([(label,m[key]) for label,key in zip(labels,keys)])}</div>"
                       f"<div><h3>Confusion counts</h3>{matrix}<h3>Outer folds</h3>{folds}</div></div>{diagnostic_panels(name, section['curves'], m, rate)}</section>")
     profile_rows = [[i+1, int(p.records), int(p.defaults), pct(p.default_rate)] for i,p in enumerate(profiles.head(10).itertuples())]
     feature_rows = [[f.feature, f.distinct_values, f.missing, "Yes" if f.used_by_model else "No"] for f in features.itertuples()]
@@ -55,20 +55,20 @@ h2{{font-size:23px;margin:0 0 12px;line-height:1.2}} h3{{font-size:15px;margin:1
 svg{{display:block;width:100%;height:auto;margin:16px 0}} section{{background:#fff;border:1px solid #d8d5ce;padding:24px;margin:18px 0}} p{{max-width:85ch}}
 .stats{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}} .stat{{border-top:2px solid #b2763f;padding:12px;background:#fff}}
 .stat b{{display:block;font-size:27px;font-variant-numeric:tabular-nums}} .stat span{{color:#536070}}
-.twocol{{display:grid;grid-template-columns:1fr 1fr;gap:28px}} .barrow{{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:12px 0}}
+.twocol{{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}} .barrow{{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:12px 0}}
 .track{{height:10px;background:#e7e9ed}} .track i{{display:block;height:100%;background:#466887}} .barrow b{{text-align:right;font-variant-numeric:tabular-nums}}
 .diagnostic{{min-width:0;margin:12px 0;padding:14px;border-top:2px solid #d8d5ce}} .diagnostic svg{{font-size:11px;fill:#243b55}} .legend{{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px}} .legend i{{display:inline-block;width:10px;height:10px;margin-right:6px}} .threshold-explorer{{margin-top:24px;padding:18px;background:#f3f1ec}} .threshold-explorer input{{display:block;width:100%;accent-color:#466887}} .threshold-stats{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}} .threshold-stats b{{display:block;font-size:20px}} details{{margin:14px 0}} summary{{cursor:pointer;font-weight:600}} .scroll{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}} th,td{{text-align:left;padding:8px 10px;border-bottom:1px solid #e1e2e5}} th{{background:#e9edf1}}
-small{{color:#4a5665}} footer{{border-top:1px solid #c9c6bf;padding-top:16px;color:#4a5665}}
-@media(max-width:720px){{main{{padding:20px 12px}} section{{padding:16px}} .twocol{{grid-template-columns:1fr}} .stats{{grid-template-columns:1fr 1fr}} .barrow{{grid-template-columns:110px 1fr 54px;font-size:13px}}}}
+nav a{{color:#355e86;font-weight:600}} nav{{display:flex;flex-wrap:wrap;gap:8px}} small{{color:#4a5665}} footer{{border-top:1px solid #c9c6bf;padding-top:16px;color:#4a5665}}
+@media(max-width:720px){{main{{padding:20px 12px}} section{{padding:16px}} .twocol{{grid-template-columns:minmax(0,1fr)}} .stats{{grid-template-columns:1fr 1fr}} .threshold-stats{{grid-template-columns:1fr 1fr}} .barrow{{grid-template-columns:110px 1fr 54px;font-size:13px}}}}
 </style></head><body><main><header><div class="eyebrow">Applied credit risk research / {escape(metrics["model"])}</div>
-<h1>Credit default prediction</h1><p>Discrimination and generalisation across aggregated borrower profiles. All metrics below come from nested cross-validation on labelled records.</p></header>
+<h1>Credit default prediction</h1><p>Discrimination and generalisation across aggregated borrower profiles. Validation metrics come from nested cross-validation on labelled records.</p><nav aria-label="Report sections"><a href="#data">Data</a> · <a href="#row">Row validation</a> · <a href="#group">Profile validation</a> · <a href="#effects">Feature effects</a></nav></header>
 <div class="stats"><div class="stat"><b>{total:,}</b><span>Labelled records</span></div><div class="stat"><b>{pct(rate)}</b><span>Observed default rate</span></div><div class="stat"><b>{len(profiles)}</b><span>Distinct profiles</span></div><div class="stat"><b>{metrics["data"]["unlabelled"]:,}</b><span>Unlabelled records</span></div></div>
-<section><h2>What the data can tell us</h2><p>{mixed} profiles contain both outcomes, accounting for {mixed_records:,} labelled records. Identical model inputs can have different outcomes. Grouped validation examines how the model behaves when these profile descriptions are unseen.</p>
+<section id="data"><h2>What the data can tell us</h2><p>{mixed} profiles contain both outcomes, accounting for {mixed_records:,} labelled records. Identical model inputs can have different outcomes. Grouped validation examines how the model behaves when these profile descriptions are unseen.</p>
 {profile_distribution_svg(profiles)}
 <div class="twocol"><div><h3>Class distribution</h3>{bars([("Non-default",1-rate),("Default",rate)])}</div><div><h3>Ten most frequent profiles</h3>{table(["Profile rank","Records","Defaults","Default rate"], profile_rows)}</div></div></section>
 {''.join(panels)}
 <section><h2>Feature inventory</h2>{table(["Characteristic","Distinct values","Missing","Used"], feature_rows)}</section>
-<section><h2>Fitted feature effects</h2><p>Coefficients reflect associations on the encoded scale. They are not causal estimates.</p>{table(["Encoded characteristic","Coefficient"], coefficient_rows)}</section>
+<section id="effects"><h2>Fitted feature effects</h2><p>Coefficients reflect associations on the encoded scale. They are not causal estimates.</p>{table(["Encoded characteristic","Coefficient"], coefficient_rows)}</section>
 <section><h2>Final scoring configuration</h2><p>Selected classification threshold: <strong>{metrics["final_threshold"]:.3f}</strong>. Scores on unlabelled records have no verified outcomes and cannot be used to estimate performance.</p><p>Weighted scores and separately calibrated estimates are both exported. Calibration was assessed only within this dataset and does not establish real-world probabilities of default. Profile construction used source covariates before splitting. The study does not establish external, temporal or fairness performance, and is not suitable for lending decisions.</p></section>
 <footer>Research and education only. Generated from the local data and model run.</footer></main>{EXPLORER_SCRIPT}</body></html>"""
     path.write_text(page, encoding="utf-8")
