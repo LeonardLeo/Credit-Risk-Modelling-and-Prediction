@@ -101,6 +101,33 @@ class CreditRiskTests(unittest.TestCase):
         self.assertAlmostEqual(sum(curves["score_histogram"]["default"]), 1)
         self.assertAlmostEqual(sum(curves["score_histogram"]["non_default"]), 1)
 
+    def test_feature_subset_validation(self):
+        model = make_model("ordinal", FEATURES[:-1]).fit(self.train[FEATURES], self.train[TARGET])
+        self.assertEqual(model.named_steps["classifier"].coef_.shape[1], len(FEATURES) - 1)
+        with self.assertRaises(ValueError):
+            make_model("ordinal", [])
+        with self.assertRaises(ValueError):
+            make_model("ordinal", ["Id"])
+
+    def test_interpretation_alignment_and_summary(self):
+        from credit_risk.interpretation import align_predictions, category_statistics, summarise_ablation
+        y = self.train[TARGET].to_numpy()
+        pred = pd.DataFrame({ID: self.train[ID], "validation_scheme": "row",
+                             "observed_default": y, "fold": np.arange(len(y)) % 5 + 1,
+                             "risk_score": .5, "estimated_probability": .28, "predicted_default": 1})
+        aligned = align_predictions(self.train, pred.sample(frac=1, random_state=42), "row")
+        self.assertEqual(aligned[ID].tolist(), self.train[ID].tolist())
+        stats = category_statistics(self.train, aligned, "row")
+        self.assertTrue((stats.groupby("feature").records.sum() == len(y)).all())
+        self.assertTrue((stats.groupby("feature").defaults.sum() == y.sum()).all())
+        with self.assertRaises(ValueError):
+            align_predictions(self.train, pred.iloc[:-1], "row")
+        folds = pd.DataFrame({"scheme": ["row"] * 2, "feature": ["x"] * 2,
+                              "fold": [1, 2], "auc_change": [.02, -.01]})
+        summary = summarise_ablation(folds).iloc[0]
+        self.assertAlmostEqual(summary.mean_auc_change, .005)
+        self.assertEqual(summary.positive_folds, 1)
+
     def test_categorical_model(self):
         model = make_model("categorical").fit(self.train[FEATURES], self.train[TARGET])
         scores = model.predict_proba(self.unlabelled[FEATURES])[:, 1]

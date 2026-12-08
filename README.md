@@ -49,6 +49,14 @@ python -m unittest discover -s tests -v
 
 Open `outputs/report.html` in a browser. The report is generated from the run and does not require a web server.
 
+For matched-fold feature removal and category-level analysis of the ordinal model:
+
+```bash
+python -m credit_risk.interpretation
+```
+
+Open `outputs/interpretation.html` to inspect feature sensitivity, variation across the five folds, and observed versus estimated default rates by category.
+
 To examine the encoding assumptions or topological features separately:
 
 ```bash
@@ -69,6 +77,9 @@ Open `outputs/comparison.html` for a single comparison of all three modelling ap
 | profile_summary.csv | Observed default counts and rates for each labelled profile |
 | feature_summary.csv | Counts, missing values and cardinality by feature |
 | feature_effects.csv | Logistic coefficients on the fitted feature scale |
+| interpretation.html | Ordinal-model feature removal and category diagnostics |
+| feature_ablation_summary.csv / feature_ablation_folds.csv | Matched-fold AUC changes and fold variation |
+| category_diagnostics.csv | Observed and estimated rates, sample counts and flagged shares |
 | validation_predictions.csv | Out-of-fold scores and decisions for both validation schemes |
 | predictions.csv | Identifier, weighted model score, estimated probability and predicted default indicator |
 | model.joblib | Fitted pipeline, probability calibrator, feature schema and chosen threshold |

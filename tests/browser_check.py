@@ -12,7 +12,8 @@ def main():
     paths = {"ordinal": OUTPUT / "report.html",
              "categorical": OUTPUT / "categorical" / "report.html",
              "topology": OUTPUT / "topology" / "report.html",
-             "comparison": OUTPUT / "comparison.html"}
+             "comparison": OUTPUT / "comparison.html",
+             "interpretation": OUTPUT / "interpretation.html"}
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         for device, viewport in [("desktop", {"width": 1440, "height": 1000}),
@@ -25,7 +26,13 @@ def main():
                 page.goto(path.as_uri(), wait_until="load")
                 assert page.locator("h1").count() == 1, name
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (name, device)
-                if name == "comparison":
+                if name == "interpretation":
+                    assert page.locator(".ablation-row").count() == 28
+                    assert page.locator("details").count() == 30
+                    page.locator("#row details summary").first.click()
+                    assert page.locator("#row details").first.get_attribute("open") is not None
+                    page.locator("#row details summary").first.click()
+                elif name == "comparison":
                     assert page.locator("tbody tr").count() == 6
                     for link in page.locator("tbody a").all():
                         href = link.get_attribute("href")

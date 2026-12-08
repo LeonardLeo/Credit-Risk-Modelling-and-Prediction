@@ -21,6 +21,7 @@ jobs:
       - run: python train.py --model categorical --output outputs/categorical
       - run: python train.py --model topology --output outputs/topology
       - run: python -m credit_risk.compare outputs
+      - run: python -m credit_risk.interpretation
       - run: python -m pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python tests/browser_check.py
@@ -29,6 +30,9 @@ jobs:
           name: credit-risk-reports
           path: |
             outputs/comparison.html
+            outputs/interpretation.html
+            outputs/feature_ablation*.csv
+            outputs/category_diagnostics.csv
             outputs/screenshots/*.png
             outputs/**/report.html
             outputs/**/metrics.json

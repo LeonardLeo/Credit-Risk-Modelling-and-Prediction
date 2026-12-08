@@ -18,12 +18,15 @@ SEED = 42
 THRESHOLDS = np.arange(10, 190) / 200
 
 
-def make_model(kind: str = "ordinal") -> Pipeline:
+def make_model(kind: str = "ordinal", features=None) -> Pipeline:
+    features = list(FEATURES if features is None else features)
+    if not features or len(set(features)) != len(features) or not set(features) <= set(FEATURES):
+        raise ValueError("Invalid feature subset.")
     if kind not in {"ordinal", "categorical", "topology"}:
         raise ValueError(f"Unknown model: {kind}")
     encoder = (OneHotEncoder(handle_unknown="ignore") if kind == "categorical" else
-               OrdinalEncoder(categories=[ORDERS[c] for c in FEATURES]))
-    steps = [("encode", ColumnTransformer([("features", encoder, FEATURES)]))]
+               OrdinalEncoder(categories=[ORDERS[c] for c in features]))
+    steps = [("encode", ColumnTransformer([("features", encoder, features)]))]
     if kind == "topology":
         from research.topology import LocalTopology
         steps.extend([
