@@ -77,7 +77,26 @@ python -m credit_risk.workspace outputs
 
 Open `outputs/index.html`. It links all six analytical reports and summarises the main findings. Generate the ordinal interpretation and all three model runs first.
 
-<!-- VERIFIED_PREVIEWS -->
+## Research workspace preview
+
+Actual Chromium captures from the successful research and browser verification run.
+
+![Research workspace and report navigation](docs/assets/screenshots/workspace.png)
+
+<details>
+<summary>Data, model diagnostics, feature interpretation and reporting sensitivity</summary>
+
+![Ordinal model and profile distribution](docs/assets/screenshots/ordinal.png)
+
+![Held-out model diagnostic charts](docs/assets/screenshots/diagnostics.png)
+
+![Feature sensitivity report](docs/assets/screenshots/interpretation.png)
+
+![Reporting sensitivity and model comparison](docs/assets/screenshots/robustness.png)
+
+</details>
+
+Reproduce all captures by following the run instructions above and running the browser checks. See [verification history](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions) for the associated results.
 
 ## Output files
 
