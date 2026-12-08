@@ -1,4 +1,4 @@
-# Credit Default Prediction
+# Credit Risk Modelling and Prediction
 
 An applied credit risk study using anonymised borrower profiles. The project examines how much information is retained when detailed financial records are reduced to broad categories, and whether the remaining information can support meaningful default prediction.
 
@@ -68,6 +68,17 @@ python -m credit_risk.compare outputs
 
 Open `outputs/comparison.html` for a single comparison of all three modelling approaches.
 
+To investigate the role of reporting information and assemble the complete research workspace:
+
+```bash
+python -m credit_risk.robustness
+python -m credit_risk.workspace outputs
+```
+
+Open `outputs/index.html`. It links all six analytical reports and summarises the main findings. Generate the ordinal interpretation and all three model runs first.
+
+<!-- VERIFIED_PREVIEWS -->
+
 ## Output files
 
 | File | Contents |
@@ -80,6 +91,9 @@ Open `outputs/comparison.html` for a single comparison of all three modelling ap
 | interpretation.html | Ordinal-model feature removal and category diagnostics |
 | feature_ablation_summary.csv / feature_ablation_folds.csv | Matched-fold AUC changes and fold variation |
 | category_diagnostics.csv | Observed and estimated rates, sample counts and flagged shares |
+| robustness.html | Matched comparison of financial and reporting feature groups |
+| reporting_sensitivity.csv / reporting_resampling.csv | Paired model results and conditional profile-resampling ranges |
+| index.html | Unified research workspace |
 | validation_predictions.csv | Out-of-fold scores and decisions for both validation schemes |
 | predictions.csv | Identifier, weighted model score, estimated probability and predicted default indicator |
 | model.joblib | Fitted pipeline, probability calibrator, feature schema and chosen threshold |

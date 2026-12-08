@@ -13,7 +13,9 @@ def main():
              "categorical": OUTPUT / "categorical" / "report.html",
              "topology": OUTPUT / "topology" / "report.html",
              "comparison": OUTPUT / "comparison.html",
-             "interpretation": OUTPUT / "interpretation.html"}
+             "interpretation": OUTPUT / "interpretation.html",
+             "robustness": OUTPUT / "robustness.html",
+             "workspace": OUTPUT / "index.html"}
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         for device, viewport in [("desktop", {"width": 1440, "height": 1000}),
@@ -26,7 +28,19 @@ def main():
                 page.goto(path.as_uri(), wait_until="load")
                 assert page.locator("h1").count() == 1, name
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (name, device)
-                if name == "interpretation":
+                if name == "workspace":
+                    assert page.locator(".report-link").count() == 6
+                    for link in page.locator(".report-link").all():
+                        assert (path.parent / link.get_attribute("href")).is_file()
+                    page.locator(".report-link").first.click()
+                    assert page.locator(".diagnostic").count() == 8
+                    page.go_back(wait_until="load")
+                    assert page.locator(".report-link").count() == 6
+                elif name == "robustness":
+                    assert page.locator(".bar-row").count() == 6
+                    assert page.locator("tbody tr").count() == 10
+                    assert "Paired profile resampling" in page.locator("main").inner_text()
+                elif name == "interpretation":
                     assert page.locator(".ablation-row").count() == 28
                     assert page.locator("details").count() == 30
                     page.locator("#row details summary").first.click()
@@ -53,14 +67,21 @@ def main():
                         slider.press("End")
                         assert control.locator("[data-value]").inner_text() == "1.00"
                         assert control.locator('[data-key="flagged"]').inner_text() == "0.0%"
-                        for _ in range(50):
-                            slider.press("ArrowLeft")
+                        slider.press("ArrowLeft")
+                        assert control.locator("[data-value]").inner_text() == "0.99"
+                        slider.evaluate("(el) => { el.value = '50'; el.dispatchEvent(new Event('input', {bubbles:true})); }")
                         assert control.locator("[data-value]").inner_text() == "0.50"
                     page.locator("#row details summary").click()
                     assert page.locator("#row details").get_attribute("open") is not None
                     page.locator("#row details summary").click()
                 assert not errors, (name, device, errors)
+                page.evaluate("window.scrollTo(0, 0)")
                 page.screenshot(path=str(target / f"{name}-{device}.png"), full_page=True)
+                if device == "desktop" and name in {"workspace", "ordinal", "interpretation", "robustness"}:
+                    page.screenshot(path=str(target / f"{name}-preview.png"), full_page=False)
+                    if name == "ordinal":
+                        page.locator("#row .diagnostic").first.scroll_into_view_if_needed()
+                        page.screenshot(path=str(target / "diagnostics-preview.png"), full_page=False)
                 print(f"Browser check passed: {name} / {device}")
             page.close()
         browser.close()

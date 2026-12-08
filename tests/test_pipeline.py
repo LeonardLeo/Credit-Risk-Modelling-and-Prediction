@@ -128,6 +128,22 @@ class CreditRiskTests(unittest.TestCase):
         self.assertAlmostEqual(summary.mean_auc_change, .005)
         self.assertEqual(summary.positive_folds, 1)
 
+    def test_reporting_feature_partition_and_resampling(self):
+        from credit_risk.robustness import FINANCIAL, REPORTING, paired_profile_resampling
+        self.assertEqual(len(FINANCIAL), 10)
+        self.assertEqual(len(REPORTING), 4)
+        self.assertFalse(set(FINANCIAL) & set(REPORTING))
+        self.assertEqual(set(FINANCIAL) | set(REPORTING), set(FEATURES))
+        y = np.array([0, 1, 0, 1, 0, 1])
+        groups = np.array([0, 0, 1, 1, 2, 2])
+        scores = np.array([.1, .7, .3, .8, .2, .9])
+        result = paired_profile_resampling(y, groups, scores, scores, scores, scores, draws=20)
+        self.assertEqual(result["valid_draws"], 20)
+        self.assertEqual(result["profiles"], 3)
+        for name in ("auc_low", "auc_high", "brier_low", "brier_high"):
+            self.assertAlmostEqual(result[name], 0)
+        self.assertEqual(result, paired_profile_resampling(y, groups, scores, scores, scores, scores, draws=20))
+
     def test_categorical_model(self):
         model = make_model("categorical").fit(self.train[FEATURES], self.train[TARGET])
         scores = model.predict_proba(self.unlabelled[FEATURES])[:, 1]
