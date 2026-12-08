@@ -52,6 +52,9 @@ def run(data_dir: Path, output: Path, kind: str = "ordinal"):
     render_report(output / "report.html", metrics, profiles, features, effects)
     for name, validation in metrics["validation"].items():
         print(f'{name}: F1={validation["pooled"]["f1"]:.3f}, ROC AUC={validation["pooled"]["roc_auc"]:.3f}')
+    for name, validation in metrics["validation"].items():
+        m = validation["pooled"]
+        print(f'{kind} / {name}: Brier raw={m["brier_raw"]:.4f}, calibrated={m["brier_calibrated"]:.4f}, reference={m["brier_reference"]:.4f}; log loss calibrated={m["log_loss_calibrated"]:.4f}')
     print(f"Wrote research outputs to {output.resolve()}")
     return metrics
 
