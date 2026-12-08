@@ -1,0 +1,34 @@
+# Methodology
+
+## Research question
+
+Can aggregated financial profile characteristics distinguish default events, and how sensitive is that distinction to the way profiles are represented and validation is constructed?
+
+## Data preparation and exploration
+
+The model consumes the derived categorical profile tables described in the data documentation. It validates all required columns, uniqueness and non-overlap of identifiers, binary labels, and known feature levels. The two constant fields and identifiers are excluded. The report includes profile frequency, observed default rate, mixed-outcome profiles, and feature distributions.
+
+## Model
+
+The main model is a regularised logistic regression with balanced class weights. The ordinal representation retains the category mapping used in the earlier project. The ordering is an encoding choice, not a demonstrated monotonic risk relationship. For example, Unknown is a reporting state rather than the lowest income, and housing tenure is nominal. A separate one-hot encoding option permits a sensitivity analysis without assuming equal spacing or category order.
+
+A weighted classifier's scores are not calibrated probabilities of default. Coefficients describe associations on the encoded scale, not causal effects.
+
+## Validation and threshold choice
+
+Each evaluation uses five outer folds and four inner folds, with fixed random seeds. In each outer fold, a new pipeline is fitted on the outer training rows. The threshold is selected from predictions produced by inner cross-validation on those training rows only. The outer fold is then scored without using its labels to choose that threshold. The candidate grid is 0.05 to 0.945 in increments of 0.005, with the higher threshold retained for exact F1 ties.
+
+Two validation schemes answer different questions:
+
+- Stratified row validation estimates discrimination on records drawn from the same profile population.
+- Stratified group validation keeps every identical 14-feature profile together, in both the inner and outer splits. This is a stress test for unseen profiles, not an external validation study.
+
+Report F1, precision, recall, specificity, balanced accuracy, ROC AUC, average precision and confusion counts. Score-based metrics use the continuous scores, while classification metrics use each outer fold's independently chosen threshold. Pooled results describe the cross-validation procedure; no independent holdout performance is claimed. Report fold variation as descriptive, not a confidence interval.
+
+The final threshold is selected with cross-validation over all labelled data, and the final model is fitted on all those rows. Scores on the 750 unlabelled rows cannot be evaluated without independently supplied outcomes.
+
+## Limitations
+
+The original profile construction used source covariates before the labelled/unlabelled split. This cannot be undone from the available derived tables. Group-level features hide variation within profiles. There is no verified time ordering, population coverage, outcome horizon, external validation, calibration, or reliable protected-characteristic analysis. These gaps prevent operational lending use. F1 is a classification diagnostic, not a measure of financial loss, profitability or fairness. An eventual lending model would need a defined outcome horizon, representative data, calibration, cost-sensitive evaluation, fairness checks and human governance.
+
+The project has no evidence of distributed processing or a large-scale deployment. The dataset size does not warrant a big-data infrastructure claim.
