@@ -29,8 +29,9 @@ See [data provenance and field definitions](data/README.md) before interpreting 
 2. Summarises missingness, repeated profiles, feature distributions and observed default rates.
 3. Fits a balanced logistic regression with explicit ordinal encoding. A categorical encoding option tests sensitivity to the ordering assumptions.
 4. Uses nested stratified cross-validation to select classification thresholds without using the outer validation labels. A separate profile-group evaluation tests transfer to unseen profiles.
-5. Fits the final model on the labelled data and generates scores for the unlabelled records, alongside an HTML analytical report.
-6. Optionally investigates persistent homology in local neighbourhoods of the feature space using the same evaluation procedure.
+5. Fits a sigmoid probability calibrator using inner-fold predictions, evaluates probability accuracy and exports both raw scores and probability estimates.
+6. Fits the final model on the labelled data and generates scores for the unlabelled records, alongside an interactive HTML analytical report.
+7. Optionally investigates persistent homology in local neighbourhoods of the feature space using the same evaluation procedure.
 
 ## Run locally
 
@@ -54,26 +55,37 @@ To examine the encoding assumptions or topological features separately:
 python train.py --model categorical --output outputs/categorical
 python -m pip install -r requirements-research.txt
 python train.py --model topology --output outputs/topology
+python -m credit_risk.compare outputs
 ```
+
+Open `outputs/comparison.html` for a single comparison of all three modelling approaches.
 
 ## Output files
 
 | File | Contents |
 | --- | --- |
-| report.html | Data quality, profile structure, model diagnostics and limitations |
+| report.html | Data quality, ROC and precision-recall curves, score distributions, reliability plots, threshold explorer and limitations |
 | metrics.json | Pooled and fold-level validation metrics, thresholds and training configuration |
 | profile_summary.csv | Observed default counts and rates for each labelled profile |
 | feature_summary.csv | Counts, missing values and cardinality by feature |
 | feature_effects.csv | Logistic coefficients on the fitted feature scale |
 | validation_predictions.csv | Out-of-fold scores and decisions for both validation schemes |
-| predictions.csv | Identifier, model score and predicted default indicator |
-| model.joblib | Fitted pipeline, feature schema and chosen threshold |
+| predictions.csv | Identifier, weighted model score, estimated probability and predicted default indicator |
+| model.joblib | Fitted pipeline, probability calibrator, feature schema and chosen threshold |
 
-The model score comes from a class-weighted classifier. It is not a calibrated probability of default. The classification threshold is a research setting, not a lending policy.
+The weighted model score and sigmoid-adjusted probability estimate are separate outputs. The latter is evaluated on outer-fold predictions against a training-prevalence reference. Neither establishes an externally validated probability of default. The classification threshold is a research setting, not a lending policy.
 
 ## Interpretation
 
-Earlier exploration of this dataset found limited separation between the two outcome classes. The original ordinal model reported an F1 of about 0.464 after choosing its threshold on the same pooled cross-validation predictions. That figure is historical and should not be confused with the new nested evaluation. Fresh results are generated when the project is run.
+The first verified nested evaluation found modest separation between the two outcome classes:
+
+| Model | Row F1 | Row ROC AUC | Unseen-profile F1 | Unseen-profile ROC AUC |
+| --- | ---: | ---: | ---: | ---: |
+| Ordinal logistic | 0.464 | 0.604 | 0.459 | 0.596 |
+| Categorical logistic | 0.464 | 0.599 | 0.456 | 0.590 |
+| Topological features | 0.459 | 0.605 | 0.456 | 0.591 |
+
+These results are from the [verified run](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions/runs/48101576584), before the separate calibration diagnostics were introduced. They describe the raw scores and fold-specific decisions. The simpler ordinal representation remains the default; topological features did not consistently improve individual prediction. Fresh results are generated when the project is run.
 
 The profile-group analysis is particularly important because random row splits can put identical profile descriptions in both training and validation. Even group-based validation cannot establish performance on a new lender, geography or time period.
 

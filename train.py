@@ -6,6 +6,8 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
+from credit_risk.calibration import calibrate
+from credit_risk.diagnostics import curve_data
 from credit_risk.data import FEATURES, ID, TARGET, feature_summary, load_data, profile_summary
 from credit_risk.model import SEED, evaluate, feature_effects, fit_final
 from credit_risk.report import render_report
@@ -30,10 +32,11 @@ def run(data_dir: Path, output: Path, kind: str = "ordinal"):
         predictions.insert(0, ID, train[ID].to_numpy())
         predictions.insert(1, "validation_scheme", name)
         validation_frames.append(predictions)
-    model, threshold = fit_final(X, y, kind)
+        metrics["validation"][name]["curves"] = curve_data(predictions)
+    model, threshold, calibrator = fit_final(X, y, kind)
     metrics["final_threshold"] = threshold
     scores = model.predict_proba(unlabelled[FEATURES])[:, 1]
-    predictions = pd.DataFrame({ID: unlabelled[ID], "risk_score": scores, "predicted_default": (scores >= threshold).astype(int)})
+    predictions = pd.DataFrame({ID: unlabelled[ID], "risk_score": scores, "estimated_probability": calibrate(calibrator, scores), "predicted_default": (scores >= threshold).astype(int)})
     effects = feature_effects(model, kind)
     output.mkdir(parents=True, exist_ok=True)
     profiles.to_csv(output / "profile_summary.csv", index=False)
@@ -42,7 +45,7 @@ def run(data_dir: Path, output: Path, kind: str = "ordinal"):
     pd.concat(validation_frames, ignore_index=True).to_csv(output / "validation_predictions.csv", index=False)
     predictions.to_csv(output / "predictions.csv", index=False)
     (output / "metrics.json").write_text(json.dumps(metrics, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    joblib.dump({"pipeline": model, "threshold": threshold, "features": FEATURES, "model": kind}, output / "model.joblib")
+    joblib.dump({"pipeline": model, "calibrator": calibrator, "threshold": threshold, "features": FEATURES, "model": kind}, output / "model.joblib")
     render_report(output / "report.html", metrics, profiles, features, effects)
     for name, validation in metrics["validation"].items():
         print(f'{name}: F1={validation["pooled"]["f1"]:.3f}, ROC AUC={validation["pooled"]["roc_auc"]:.3f}')

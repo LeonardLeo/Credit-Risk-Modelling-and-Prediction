@@ -8,6 +8,8 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from credit_risk.calibration import calibrate, fit_calibrator, probability_metrics
+from credit_risk.diagnostics import reliability, curve_data
 from credit_risk.data import FEATURES, ID, TARGET, load_data, profile_groups, profile_summary, validate
 from credit_risk.figures import profile_distribution_svg
 from credit_risk.model import diagnostics, make_model, select_threshold, splits
@@ -76,6 +78,29 @@ class CreditRiskTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             select_threshold(y, np.array([.1, .2, np.nan, .9]))
 
+    def test_probability_calibration_and_reference(self):
+        y = np.array([0, 0, 0, 1, 1, 1])
+        raw = np.array([.1, .2, .3, .6, .7, .9])
+        calibrated = calibrate(fit_calibrator(raw, y), raw)
+        self.assertTrue(((calibrated >= 0) & (calibrated <= 1)).all())
+        self.assertTrue((np.diff(calibrated) > 0).all())
+        m = probability_metrics(y, raw, calibrated, np.full(len(y), .5))
+        self.assertAlmostEqual(m["brier_reference"], .25)
+        self.assertEqual(sum(b["records"] for b in reliability(y, calibrated)), len(y))
+        with self.assertRaises(ValueError):
+            calibrate(fit_calibrator(raw, y), np.array([np.nan]))
+
+    def test_threshold_endpoints_and_histogram(self):
+        frame = pd.DataFrame({"observed_default": [0, 0, 1, 1],
+                              "risk_score": [.1, .2, .8, .9],
+                              "estimated_probability": [.15, .25, .75, .85]})
+        curves = curve_data(frame)
+        self.assertEqual(len(curves["thresholds"]), 101)
+        self.assertEqual(curves["thresholds"][0]["flagged"], 1)
+        self.assertEqual(curves["thresholds"][-1]["flagged"], 0)
+        self.assertAlmostEqual(sum(curves["score_histogram"]["default"]), 1)
+        self.assertAlmostEqual(sum(curves["score_histogram"]["non_default"]), 1)
+
     def test_categorical_model(self):
         model = make_model("categorical").fit(self.train[FEATURES], self.train[TARGET])
         scores = model.predict_proba(self.unlabelled[FEATURES])[:, 1]
@@ -90,6 +115,7 @@ class CreditRiskTests(unittest.TestCase):
             pred = pd.read_csv(output / "predictions.csv")
             self.assertEqual(pred[ID].tolist(), self.unlabelled[ID].tolist())
             self.assertTrue(pred.risk_score.between(0, 1).all())
+            self.assertTrue(pred.estimated_probability.between(0, 1).all())
             self.assertTrue(set(pred.predicted_default) <= {0, 1})
             val = pd.read_csv(output / "validation_predictions.csv")
             for name in ["row", "group"]:
@@ -100,10 +126,17 @@ class CreditRiskTests(unittest.TestCase):
                 self.assertTrue((rows.predicted_default == (rows.risk_score >= rows.threshold)).all())
                 m = metrics["validation"][name]["pooled"]
                 self.assertEqual(sum(m[k] for k in ["tn", "fp", "fn", "tp"]), len(self.train))
+                self.assertAlmostEqual(m["brier_calibrated"], float(((rows.estimated_probability - rows.observed_default) ** 2).mean()))
+                self.assertAlmostEqual(m["brier_reference"], float(((rows.reference_probability - rows.observed_default) ** 2).mean()))
+                self.assertTrue(rows.estimated_probability.between(0, 1).all())
             artifact = joblib.load(output / "model.joblib")
             reproduced = artifact["pipeline"].predict_proba(self.unlabelled[FEATURES])[:, 1]
             np.testing.assert_allclose(reproduced, pred.risk_score)
-            self.assertIn("Unseen profile stress test", (output / "report.html").read_text())
+            np.testing.assert_allclose(calibrate(artifact["calibrator"], reproduced), pred.estimated_probability)
+            html = (output / "report.html").read_text()
+            self.assertIn("Unseen profile stress test", html)
+            self.assertIn("Probability reliability", html)
+            self.assertEqual(html.count("data-explorer>"), 2)
 
     @unittest.skipUnless(importlib.util.find_spec("ripser"), "optional topology dependency not installed")
     def test_topology_reference_and_features(self):

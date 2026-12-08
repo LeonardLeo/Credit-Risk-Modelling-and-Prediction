@@ -11,6 +11,7 @@ from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold
 from sklearn.pipeline import Pipeline, FeatureUnion
 from sklearn.preprocessing import FunctionTransformer, MinMaxScaler, OneHotEncoder, OrdinalEncoder
 
+from .calibration import fit_calibrator, calibrate, probability_metrics
 from .data import FEATURES, ORDERS, profile_groups
 
 SEED = 42
@@ -85,6 +86,8 @@ def evaluate(X: pd.DataFrame, y: np.ndarray, kind: str, grouped: bool = False):
     groups = profile_groups(X) if grouped else None
     scores = np.full(len(y), np.nan)
     thresholds = np.full(len(y), np.nan)
+    probabilities = np.full(len(y), np.nan)
+    reference = np.full(len(y), np.nan)
     fold_ids = np.zeros(len(y), dtype=int)
     fold_metrics = []
     for number, (tr, va) in enumerate(splits(X, y, groups, 5, SEED), 1):
@@ -92,22 +95,32 @@ def evaluate(X: pd.DataFrame, y: np.ndarray, kind: str, grouped: bool = False):
         inner_groups = None if groups is None else groups[tr]
         inner = out_of_fold_scores(X_tr, y_tr, kind, inner_groups, seed=SEED + number)
         threshold = select_threshold(y_tr, inner)
+        calibrator = fit_calibrator(inner, y_tr)
         model = make_model(kind).fit(X_tr, y_tr)
         score = model.predict_proba(X.iloc[va])[:, 1]
         scores[va], thresholds[va], fold_ids[va] = score, threshold, number
-        fold_metrics.append({"fold": number, "threshold": threshold, **diagnostics(y[va], score, score >= threshold)})
+        probabilities[va] = calibrate(calibrator, score)
+        reference[va] = float(y_tr.mean())
+        fold_metrics.append({"fold": number, "threshold": threshold,
+                             **diagnostics(y[va], score, score >= threshold),
+                             **probability_metrics(y[va], score, probabilities[va], reference[va])})
     if not np.isfinite(scores).all() or not np.isfinite(thresholds).all() or not (fold_ids > 0).all():
         raise RuntimeError("Incomplete outer validation.")
     decisions = (scores >= thresholds).astype(int)
-    summary = {"pooled": diagnostics(y, scores, decisions), "folds": fold_metrics}
+    if not np.isfinite(probabilities).all() or not np.isfinite(reference).all():
+        raise RuntimeError("Incomplete probability estimates.")
+    summary = {"pooled": {**diagnostics(y, scores, decisions),
+                          **probability_metrics(y, scores, probabilities, reference)}, "folds": fold_metrics}
     return summary, pd.DataFrame({"fold": fold_ids, "observed_default": y, "risk_score": scores,
+                                  "estimated_probability": probabilities,
+                                  "reference_probability": reference,
                                   "threshold": thresholds, "predicted_default": decisions})
 
 
 def fit_final(X, y, kind):
     scores = out_of_fold_scores(X, y, kind, folds=5)
     threshold = select_threshold(y, scores)
-    return make_model(kind).fit(X, y), threshold
+    return make_model(kind).fit(X, y), threshold, fit_calibrator(scores, y)
 
 
 def feature_effects(model, kind):

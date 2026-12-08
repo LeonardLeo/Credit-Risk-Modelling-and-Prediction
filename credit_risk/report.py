@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path
 
 from .figures import profile_distribution_svg
+from .charts import diagnostic_panels, EXPLORER_SCRIPT
 
 
 def render_report(path: Path, metrics, profiles, features, effects):
@@ -40,7 +41,7 @@ def render_report(path: Path, metrics, profiles, features, effects):
                       [[f["fold"], f["records"], f'{f["threshold"]:.3f}', f'{f["f1"]:.3f}', f'{f["roc_auc"]:.3f}']
                        for f in section["folds"]])
         panels.append(f"<section><h2>{title}</h2><p>{description}</p><div class='twocol'><div>{bars([(label,m[key]) for label,key in zip(labels,keys)])}</div>"
-                      f"<div><h3>Confusion counts</h3>{matrix}<h3>Outer folds</h3>{folds}</div></div></section>")
+                      f"<div><h3>Confusion counts</h3>{matrix}<h3>Outer folds</h3>{folds}</div></div>{diagnostic_panels(name, section['curves'], m, rate)}</section>")
     profile_rows = [[i+1, int(p.records), int(p.defaults), pct(p.default_rate)] for i,p in enumerate(profiles.head(10).itertuples())]
     feature_rows = [[f.feature, f.distinct_values, f.missing, "Yes" if f.used_by_model else "No"] for f in features.itertuples()]
     coefficient_rows = [[f.encoded_feature.replace("features__", ""), f'{f.coefficient:+.3f}'] for f in effects.itertuples()]
@@ -56,7 +57,7 @@ svg{{display:block;width:100%;height:auto;margin:16px 0}} section{{background:#f
 .stat b{{display:block;font-size:27px;font-variant-numeric:tabular-nums}} .stat span{{color:#536070}}
 .twocol{{display:grid;grid-template-columns:1fr 1fr;gap:28px}} .barrow{{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:12px 0}}
 .track{{height:10px;background:#e7e9ed}} .track i{{display:block;height:100%;background:#466887}} .barrow b{{text-align:right;font-variant-numeric:tabular-nums}}
-.scroll{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}} th,td{{text-align:left;padding:8px 10px;border-bottom:1px solid #e1e2e5}} th{{background:#e9edf1}}
+.diagnostic{{min-width:0;margin:12px 0;padding:14px;border-top:2px solid #d8d5ce}} .diagnostic svg{{font-size:11px;fill:#243b55}} .legend{{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px}} .legend i{{display:inline-block;width:10px;height:10px;margin-right:6px}} .threshold-explorer{{margin-top:24px;padding:18px;background:#f3f1ec}} .threshold-explorer input{{display:block;width:100%;accent-color:#466887}} .threshold-stats{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}} .threshold-stats b{{display:block;font-size:20px}} details{{margin:14px 0}} summary{{cursor:pointer;font-weight:600}} .scroll{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}} th,td{{text-align:left;padding:8px 10px;border-bottom:1px solid #e1e2e5}} th{{background:#e9edf1}}
 small{{color:#4a5665}} footer{{border-top:1px solid #c9c6bf;padding-top:16px;color:#4a5665}}
 @media(max-width:720px){{main{{padding:20px 12px}} section{{padding:16px}} .twocol{{grid-template-columns:1fr}} .stats{{grid-template-columns:1fr 1fr}} .barrow{{grid-template-columns:110px 1fr 54px;font-size:13px}}}}
 </style></head><body><main><header><div class="eyebrow">Applied credit risk research / {escape(metrics["model"])}</div>
@@ -68,6 +69,6 @@ small{{color:#4a5665}} footer{{border-top:1px solid #c9c6bf;padding-top:16px;col
 {''.join(panels)}
 <section><h2>Feature inventory</h2>{table(["Characteristic","Distinct values","Missing","Used"], feature_rows)}</section>
 <section><h2>Fitted feature effects</h2><p>Coefficients reflect associations on the encoded scale. They are not causal estimates.</p>{table(["Encoded characteristic","Coefficient"], coefficient_rows)}</section>
-<section><h2>Final scoring configuration</h2><p>Selected classification threshold: <strong>{metrics["final_threshold"]:.3f}</strong>. Scores on unlabelled records have no verified outcomes and cannot be used to estimate performance.</p><p>Class weighting means scores are not calibrated default probabilities. Profile construction used source covariates before splitting. The study does not establish external, temporal or fairness performance, and is not suitable for lending decisions.</p></section>
-<footer>Research and education only. Generated from the local data and model run.</footer></main></body></html>"""
+<section><h2>Final scoring configuration</h2><p>Selected classification threshold: <strong>{metrics["final_threshold"]:.3f}</strong>. Scores on unlabelled records have no verified outcomes and cannot be used to estimate performance.</p><p>Weighted scores and separately calibrated estimates are both exported. Calibration was assessed only within this dataset and does not establish real-world probabilities of default. Profile construction used source covariates before splitting. The study does not establish external, temporal or fairness performance, and is not suitable for lending decisions.</p></section>
+<footer>Research and education only. Generated from the local data and model run.</footer></main>{EXPLORER_SCRIPT}</body></html>"""
     path.write_text(page, encoding="utf-8")
