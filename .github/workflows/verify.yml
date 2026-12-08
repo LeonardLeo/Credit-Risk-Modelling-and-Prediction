@@ -43,3 +43,75 @@ jobs:
             outputs/**/report.html
             outputs/**/metrics.json
           if-no-files-found: error
+
+  publish_verified_previews:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/portfolio/consolidated-credit-risk' && contains(github.event.head_commit.message, '[publish verified previews]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: credit-risk-reports
+          path: verified-output
+      - name: Publish verified screenshots only
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=refs/heads/portfolio/consolidated-credit-risk
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
+          mkdir -p docs/assets/screenshots
+          for name in workspace ordinal diagnostics interpretation robustness; do
+            src="verified-output/screenshots/${name}-preview.png"
+            test -s "$src"
+            cp "$src" "docs/assets/screenshots/${name}.png"
+          done
+          python - <<'PY'
+          from pathlib import Path
+          import struct
+          images = Path("docs/assets/screenshots")
+          for path in images.glob("*.png"):
+              with path.open("rb") as file:
+                  head = file.read(24)
+              assert head[:8] == b"\x89PNG\r\n\x1a\n", path
+              assert struct.unpack(">II", head[16:24]) == (1440, 1000), path
+          path = Path("README.md")
+          text = path.read_text(encoding="utf-8")
+          marker = "<!-- VERIFIED_PREVIEWS -->"
+          assert text.count(marker) == 1
+          section = """## Research workspace preview
+
+          Actual Chromium captures from the successful research and browser verification run.
+
+          ![Research workspace and report navigation](docs/assets/screenshots/workspace.png)
+
+          <details>
+          <summary>Data, model diagnostics, feature interpretation and reporting sensitivity</summary>
+
+          ![Ordinal model and profile distribution](docs/assets/screenshots/ordinal.png)
+
+          ![Held-out model diagnostic charts](docs/assets/screenshots/diagnostics.png)
+
+          ![Feature sensitivity report](docs/assets/screenshots/interpretation.png)
+
+          ![Reporting sensitivity and model comparison](docs/assets/screenshots/robustness.png)
+
+          </details>
+
+          Reproduce all captures by following the run instructions above and running the browser checks. See [verification history](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions) for the associated results.
+          """
+          # The YAML block scalar strips its common indentation.
+          path.write_text(text.replace(marker, section.strip()), encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/assets/screenshots/workspace.png docs/assets/screenshots/ordinal.png docs/assets/screenshots/diagnostics.png docs/assets/screenshots/interpretation.png docs/assets/screenshots/robustness.png
+          git diff --cached --check
+          git commit -m "Document verified research workspace screenshots"
+          git push origin "HEAD:$branch"
