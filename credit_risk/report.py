@@ -2,6 +2,8 @@
 from html import escape
 from pathlib import Path
 
+from .figures import profile_distribution_svg
+
 
 def render_report(path: Path, metrics, profiles, features, effects):
     def pct(value):
@@ -49,7 +51,7 @@ main{{max-width:1120px;margin:auto;padding:36px 24px 60px}} header{{border-top:7
 h1{{font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-.04em;margin:8px 0 18px;font-family:Georgia,serif;font-weight:normal}}
 h2{{font-size:23px;margin:0 0 12px;line-height:1.2}} h3{{font-size:15px;margin:18px 0 6px}}
 .eyebrow{{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:#576274}}
-section{{background:#fff;border:1px solid #d8d5ce;padding:24px;margin:18px 0}} p{{max-width:85ch}}
+svg{{display:block;width:100%;height:auto;margin:16px 0}} section{{background:#fff;border:1px solid #d8d5ce;padding:24px;margin:18px 0}} p{{max-width:85ch}}
 .stats{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}} .stat{{border-top:2px solid #b2763f;padding:12px;background:#fff}}
 .stat b{{display:block;font-size:27px;font-variant-numeric:tabular-nums}} .stat span{{color:#536070}}
 .twocol{{display:grid;grid-template-columns:1fr 1fr;gap:28px}} .barrow{{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:12px 0}}
@@ -61,6 +63,7 @@ small{{color:#4a5665}} footer{{border-top:1px solid #c9c6bf;padding-top:16px;col
 <h1>Credit default prediction</h1><p>Discrimination and generalisation across aggregated borrower profiles. All metrics below come from nested cross-validation on labelled records.</p></header>
 <div class="stats"><div class="stat"><b>{total:,}</b><span>Labelled records</span></div><div class="stat"><b>{pct(rate)}</b><span>Observed default rate</span></div><div class="stat"><b>{len(profiles)}</b><span>Distinct profiles</span></div><div class="stat"><b>{metrics["data"]["unlabelled"]:,}</b><span>Unlabelled records</span></div></div>
 <section><h2>What the data can tell us</h2><p>{mixed} profiles contain both outcomes, accounting for {mixed_records:,} labelled records. Identical model inputs can have different outcomes. Grouped validation examines how the model behaves when these profile descriptions are unseen.</p>
+{profile_distribution_svg(profiles)}
 <div class="twocol"><div><h3>Class distribution</h3>{bars([("Non-default",1-rate),("Default",rate)])}</div><div><h3>Ten most frequent profiles</h3>{table(["Profile rank","Records","Defaults","Default rate"], profile_rows)}</div></div></section>
 {''.join(panels)}
 <section><h2>Feature inventory</h2>{table(["Characteristic","Distinct values","Missing","Used"], feature_rows)}</section>

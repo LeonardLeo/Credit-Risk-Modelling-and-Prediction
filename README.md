@@ -17,6 +17,10 @@ The work combines exploratory analysis, interpretable classification and an inve
 
 The records represent aggregated, anonymised profiles rather than original individual financial measurements. Many borrowers have identical features but different outcomes. This limits the granularity of any prediction.
 
+![Observed default rates across all 88 profiles](docs/assets/profile-distribution.svg)
+
+All 88 profiles have both defaulting and non-defaulting records. Observed profile default rates range from 4.35% to 59.09%, even though the underlying features cannot distinguish borrowers within a profile. Regenerate this figure with `python -m credit_risk.figures`.
+
 See [data provenance and field definitions](data/README.md) before interpreting the results.
 
 ## What the project does

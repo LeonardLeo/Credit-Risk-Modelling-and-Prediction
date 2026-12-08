@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 
 from credit_risk.data import FEATURES, ID, TARGET, load_data, profile_groups, profile_summary, validate
+from credit_risk.figures import profile_distribution_svg
 from credit_risk.model import diagnostics, make_model, select_threshold, splits
 from train import run
 
@@ -25,6 +26,12 @@ class CreditRiskTests(unittest.TestCase):
         self.assertEqual(len(self.unlabelled), 750)
         self.assertEqual(int(self.train[TARGET].sum()), 1902)
         self.assertEqual(len(profile_summary(self.train)), 88)
+
+    def test_profile_distribution_figure(self):
+        svg = profile_distribution_svg(profile_summary(self.train))
+        self.assertEqual(svg.count("<circle "), 88)
+        self.assertIn("88 of 88 profiles contain both outcomes", svg)
+        self.assertIn("28.18%", svg)
 
     def test_schema_rejects_missing_feature(self):
         with self.assertRaises(ValueError):
