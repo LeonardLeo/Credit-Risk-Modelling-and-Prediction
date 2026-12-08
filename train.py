@@ -1,153 +1,71 @@
-"""Credit default prediction with ordinal encoding, logistic regression, and an F1 threshold.
-
-All usable profile bins are ordinal-encoded with worst-to-best category order. A
-balanced logistic model is fit with stratified out-of-fold validation to tune the
-decision threshold for positive-class F1, then refit on all training rows for test
-predictions.
-"""
-
+"""Run the complete credit default research pipeline."""
+import argparse
+import json
+import hashlib
 from pathlib import Path
-import random
 
-import numpy as np
+import joblib
 import pandas as pd
-from sklearn.compose import ColumnTransformer
-from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import f1_score
-from sklearn.model_selection import StratifiedKFold
-from sklearn.preprocessing import OrdinalEncoder
 
-SEED = 42
-N_FOLDS = 5
-ID_COL = "Id"
-TARGET_COL = "Credit Default"
-CONSTANT_COLUMNS = ["Purpose Profile", "Credit Issue Level"]
-THRESHOLD_GRID = np.arange(0.05, 0.95, 0.005)
-SUBMISSION_PATH = Path("submission/submission.csv")
+from credit_risk.calibration import calibrate
+from credit_risk.diagnostics import curve_data
+from credit_risk.data import FEATURES, ID, TARGET, feature_summary, load_data, profile_summary
+from credit_risk.model import SEED, evaluate, feature_effects, fit_final
+from credit_risk.report import render_report
 
-ORDINAL_ORDERS = {
-    "Employment Profile": ["0-1 years", "2-4 years", "5-9 years", "10+ years"],
-    "Term Profile": ["Short Term", "Long Term"],
-    "Income Level": ["Unknown", "Lower", "Middle", "Higher"],
-    "Credit Score Level": ["Unknown", "Lower", "Middle", "Higher"],
-    "Loan Size Level": ["Lower", "Middle", "Higher"],
-    "Debt Burden Level": ["Unknown", "Lower", "Middle", "Higher"],
-    "Credit History Level": ["Shorter", "Typical", "Longer"],
-    "Credit Utilization Level": ["Lower", "Middle", "Higher"],
-    "Open Accounts Level": ["Fewer", "Typical", "More"],
-    "Income Reporting Profile": ["Often missing", "Mostly reported"],
-    "Delinquency Reporting Profile": ["Often missing", "Mixed", "Mostly reported"],
-    "Loan Reporting Profile": ["Often capped", "Mixed", "Standard"],
-    "Score Anomaly Profile": ["Often inflated", "Mixed", "Standard"],
-    "Home Ownership Profile": ["Home Mortgage", "Rent"],
-}
+ROOT = Path(__file__).resolve().parent
 
 
-def best_f1_threshold(labels: np.ndarray, probabilities: np.ndarray) -> tuple[float, float]:
-    best_threshold, best_f1 = 0.5, -1.0
-    for threshold in THRESHOLD_GRID:
-        f1 = f1_score(labels, (probabilities >= threshold).astype(np.int64), zero_division=0)
-        if f1 > best_f1:
-            best_f1, best_threshold = f1, float(threshold)
-    return best_threshold, best_f1
+def run(data_dir: Path, output: Path, kind: str = "ordinal"):
+    train, unlabelled = load_data(data_dir)
+    X, y = train[FEATURES], train[TARGET].to_numpy(dtype=int)
+    profiles, features = profile_summary(train), feature_summary(train)
+    metrics = {
+        "model": kind, "seed": SEED, "outer_folds": 5, "inner_folds": 4,
+        "data": {"labelled": len(train), "unlabelled": len(unlabelled),
+                 "defaults": int(y.sum()), "default_rate": float(y.mean()),
+                 "distinct_profiles": len(profiles),
+                 "labelled_sha256": hashlib.sha256((data_dir / "train.csv").read_bytes()).hexdigest(),
+                 "unlabelled_sha256": hashlib.sha256((data_dir / "unlabelled.csv").read_bytes()).hexdigest()},
+        "validation": {},
+    }
+    validation_frames = []
+    for name, grouped in [("row", False), ("group", True)]:
+        metrics["validation"][name], predictions = evaluate(X, y, kind, grouped)
+        predictions.insert(0, ID, train[ID].to_numpy())
+        predictions.insert(1, "validation_scheme", name)
+        validation_frames.append(predictions)
+        metrics["validation"][name]["curves"] = curve_data(predictions)
+    model, threshold, calibrator = fit_final(X, y, kind)
+    metrics["final_threshold"] = threshold
+    scores = model.predict_proba(unlabelled[FEATURES])[:, 1]
+    predictions = pd.DataFrame({ID: unlabelled[ID], "risk_score": scores, "estimated_probability": calibrate(calibrator, scores), "predicted_default": (scores >= threshold).astype(int)})
+    effects = feature_effects(model, kind)
+    output.mkdir(parents=True, exist_ok=True)
+    profiles.to_csv(output / "profile_summary.csv", index=False)
+    features.to_csv(output / "feature_summary.csv", index=False)
+    effects.to_csv(output / "feature_effects.csv", index=False)
+    pd.concat(validation_frames, ignore_index=True).to_csv(output / "validation_predictions.csv", index=False)
+    predictions.to_csv(output / "predictions.csv", index=False)
+    (output / "metrics.json").write_text(json.dumps(metrics, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    joblib.dump({"pipeline": model, "calibrator": calibrator, "threshold": threshold, "features": FEATURES, "model": kind}, output / "model.joblib")
+    render_report(output / "report.html", metrics, profiles, features, effects)
+    for name, validation in metrics["validation"].items():
+        print(f'{name}: F1={validation["pooled"]["f1"]:.3f}, ROC AUC={validation["pooled"]["roc_auc"]:.3f}')
+    for name, validation in metrics["validation"].items():
+        m = validation["pooled"]
+        print(f'{kind} / {name}: Brier raw={m["brier_raw"]:.4f}, calibrated={m["brier_calibrated"]:.4f}, reference={m["brier_reference"]:.4f}; log loss calibrated={m["log_loss_calibrated"]:.4f}')
+    print(f"Wrote research outputs to {output.resolve()}")
+    return metrics
 
 
-def build_encoder(ordinal_columns: list[str]) -> ColumnTransformer:
-    return ColumnTransformer(
-        [
-            (
-                "ordinal",
-                OrdinalEncoder(
-                    categories=[ORDINAL_ORDERS[c] for c in ordinal_columns],
-                    handle_unknown="use_encoded_value",
-                    unknown_value=-1,
-                ),
-                ordinal_columns,
-            ),
-        ]
-    )
-
-
-def fit_model(
-    features: pd.DataFrame, labels: np.ndarray, ordinal_columns: list[str]
-) -> tuple[ColumnTransformer, LogisticRegression]:
-    encoder = build_encoder(ordinal_columns).fit(features)
-    model = LogisticRegression(class_weight="balanced", max_iter=1000, random_state=SEED)
-    model.fit(encoder.transform(features), labels)
-    return encoder, model
-
-
-def run_eda(train: pd.DataFrame, feature_cols: list[str]) -> None:
-    labels = train[TARGET_COL]
-    positives = int(labels.sum())
-    negatives = len(labels) - positives
-    constant_cols = [col for col in feature_cols if train[col].nunique(dropna=False) <= 1]
-    active_cols = [col for col in feature_cols if col not in constant_cols]
-    profile_count = train.groupby(active_cols, dropna=False).ngroups
-
-    print("Exploratory summary")
-    print(f"Train rows: {len(train)}, features: {len(feature_cols)}")
-    print(f"Class balance: {negatives} non-default, {positives} default ({labels.mean():.3f} positive rate)")
-    print(f"Constant columns dropped: {constant_cols or 'none'}")
-    print(f"Distinct profile combinations: {profile_count}")
-    print(f"All-ones baseline F1: {f1_score(labels, np.ones(len(labels), dtype=np.int64), zero_division=0):.4f}")
-
-
-def main() -> None:
-    random.seed(SEED)
-    np.random.seed(SEED)
-
-    # 1. Load data
-    train = pd.read_csv("public/train.csv")
-    test = pd.read_csv("public/test.csv")
-    sample_submission = pd.read_csv("public/sample_submission.csv")
-
-    feature_cols = [c for c in train.columns if c not in (ID_COL, TARGET_COL)]
-
-    # 2. Exploratory analysis (printed only; no files written)
-    run_eda(train, feature_cols)
-
-    # 3. Drop constant features
-    drop_cols = [c for c in CONSTANT_COLUMNS if c in train.columns]
-    train = train.drop(columns=drop_cols)
-    test = test.drop(columns=drop_cols)
-    feature_cols = [c for c in train.columns if c not in (ID_COL, TARGET_COL)]
-
-    # 4. Separate labels and features
-    labels = train[TARGET_COL].to_numpy(np.int64)
-    ordinal_columns = [c for c in ORDINAL_ORDERS if c in feature_cols]
-    X = train[feature_cols].astype(str)
-    X_test = test[feature_cols].astype(str)
-
-    # 5. Ordinal encoding for all usable categorical features
-    print("\nFeature encoding")
-    print(f"Ordinal columns ({len(ordinal_columns)}): {ordinal_columns}")
-
-    # 6. Out-of-fold validation: encoder refit per fold, threshold tuned on OOF probabilities
-    cv = StratifiedKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
-    oof = np.zeros(len(X))
-    for train_idx, valid_idx in cv.split(X, labels):
-        encoder, model = fit_model(X.iloc[train_idx], labels[train_idx], ordinal_columns)
-        oof[valid_idx] = model.predict_proba(encoder.transform(X.iloc[valid_idx]))[:, 1]
-
-    threshold, oof_f1 = best_f1_threshold(labels, oof)
-    print("\nValidation")
-    print(f"Scheme: {N_FOLDS}-fold stratified CV, ordinal encoder refit inside each fold")
-    print(f"OOF F1={oof_f1:.4f} at threshold={threshold:.3f}")
-
-    # 7. Final model on all training data
-    encoder, model = fit_model(X, labels, ordinal_columns)
-    test_probabilities = model.predict_proba(encoder.transform(X_test))[:, 1]
-    predictions = (test_probabilities >= threshold).astype(np.int64)
-
-    # 8. Write submission
-    submission = sample_submission[[ID_COL]].copy()
-    submission[TARGET_COL] = predictions
-    SUBMISSION_PATH.parent.mkdir(exist_ok=True)
-    submission.to_csv(SUBMISSION_PATH, index=False)
-    print("\nSubmission")
-    print(f"Wrote {SUBMISSION_PATH}")
-    print(f"Test positive rate: {predictions.mean():.4f}")
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=ROOT / "data")
+    parser.add_argument("--output", type=Path, default=ROOT / "outputs")
+    parser.add_argument("--model", choices=["ordinal", "categorical", "topology"], default="ordinal")
+    args = parser.parse_args()
+    run(args.data, args.output, args.model)
 
 
 if __name__ == "__main__":

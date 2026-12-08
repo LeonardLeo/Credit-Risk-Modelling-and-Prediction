@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" role="img" aria-labelledby="title desc">
+<title id="title">Observed default rates across 88 borrower profiles</title>
+<desc id="desc">Profiles sorted by observed default rate. Every profile has both outcomes. The overall default rate is 28.18 percent.</desc>
+<rect width="940" height="390" fill="#f7f5f0"/>
+<rect x="0" y="0" width="940" height="5" fill="#243b55"/>
+<g font-family="Arial, sans-serif" fill="#243b55">
+<text x="30" y="33" font-size="13" font-weight="bold" letter-spacing="2">CREDIT RISK / PROFILE ANALYSIS</text>
+<text x="30" y="64" font-size="25" font-weight="bold">Identical profiles, different outcomes</text>
+<text x="30" y="84" font-size="12" fill="#536070">Each point represents one recurring profile. Point size reflects the number of labelled records.</text>
+<line x1="72" y1="310.00" x2="882" y2="310.00" stroke="#d7dbe0"/><text x="61" y="314.00" text-anchor="end" font-size="11">0%</text>
+<line x1="72" y1="276.15" x2="882" y2="276.15" stroke="#d7dbe0"/><text x="61" y="280.15" text-anchor="end" font-size="11">10%</text>
+<line x1="72" y1="242.31" x2="882" y2="242.31" stroke="#d7dbe0"/><text x="61" y="246.31" text-anchor="end" font-size="11">20%</text>
+<line x1="72" y1="208.46" x2="882" y2="208.46" stroke="#d7dbe0"/><text x="61" y="212.46" text-anchor="end" font-size="11">30%</text>
+<line x1="72" y1="174.62" x2="882" y2="174.62" stroke="#d7dbe0"/><text x="61" y="178.62" text-anchor="end" font-size="11">40%</text>
+<line x1="72" y1="140.77" x2="882" y2="140.77" stroke="#d7dbe0"/><text x="61" y="144.77" text-anchor="end" font-size="11">50%</text>
+<line x1="72" y1="106.92" x2="882" y2="106.92" stroke="#d7dbe0"/><text x="61" y="110.92" text-anchor="end" font-size="11">60%</text>
+<circle cx="72.00" cy="295.28" r="3.89" fill="#466887" fill-opacity=".75"><title>3 defaults / 69 records (4.35%)</title></circle>
+<circle cx="81.31" cy="289.17" r="3.85" fill="#466887" fill-opacity=".75"><title>4 defaults / 65 records (6.15%)</title></circle>
+<circle cx="90.62" cy="280.14" r="3.88" fill="#466887" fill-opacity=".75"><title>6 defaults / 68 records (8.82%)</title></circle>
+<circle cx="99.93" cy="280.14" r="4.37" fill="#466887" fill-opacity=".75"><title>12 defaults / 136 records (8.82%)</title></circle>
+<circle cx="109.24" cy="274.10" r="3.86" fill="#466887" fill-opacity=".75"><title>7 defaults / 66 records (10.61%)</title></circle>
+<circle cx="118.55" cy="273.55" r="3.85" fill="#466887" fill-opacity=".75"><title>7 defaults / 65 records (10.77%)</title></circle>
+<circle cx="127.86" cy="269.59" r="3.87" fill="#466887" fill-opacity=".75"><title>8 defaults / 67 records (11.94%)</title></circle>
+<circle cx="137.17" cy="265.20" r="3.88" fill="#466887" fill-opacity=".75"><title>9 defaults / 68 records (13.24%)</title></circle>
+<circle cx="146.48" cy="261.65" r="3.83" fill="#466887" fill-opacity=".75"><title>9 defaults / 63 records (14.29%)</title></circle>
+<circle cx="155.79" cy="260.95" r="3.89" fill="#466887" fill-opacity=".75"><title>10 defaults / 69 records (14.49%)</title></circle>
+<circle cx="165.10" cy="257.93" r="3.85" fill="#466887" fill-opacity=".75"><title>10 defaults / 65 records (15.38%)</title></circle>
+<circle cx="174.41" cy="257.12" r="3.84" fill="#466887" fill-opacity=".75"><title>10 defaults / 64 records (15.63%)</title></circle>
+<circle cx="183.72" cy="256.81" r="3.90" fill="#466887" fill-opacity=".75"><title>11 defaults / 70 records (15.71%)</title></circle>
+<circle cx="193.03" cy="250.27" r="3.88" fill="#466887" fill-opacity=".75"><title>12 defaults / 68 records (17.65%)</title></circle>
+<circle cx="202.34" cy="249.73" r="3.92" fill="#466887" fill-opacity=".75"><title>13 defaults / 73 records (17.81%)</title></circle>
+<circle cx="211.66" cy="245.29" r="3.88" fill="#466887" fill-opacity=".75"><title>13 defaults / 68 records (19.12%)</title></circle>
+<circle cx="220.97" cy="244.33" r="3.87" fill="#466887" fill-opacity=".75"><title>13 defaults / 67 records (19.40%)</title></circle>
+<circle cx="230.28" cy="244.19" r="3.91" fill="#466887" fill-opacity=".75"><title>14 defaults / 72 records (19.44%)</title></circle>
+<circle cx="239.59" cy="240.32" r="3.88" fill="#466887" fill-opacity=".75"><title>14 defaults / 68 records (20.59%)</title></circle>
+<circle cx="248.90" cy="239.70" r="5.00" fill="#466887" fill-opacity=".75"><title>54 defaults / 260 records (20.77%)</title></circle>
+<circle cx="258.21" cy="236.67" r="3.81" fill="#466887" fill-opacity=".75"><title>13 defaults / 60 records (21.67%)</title></circle>
+<circle cx="267.52" cy="233.08" r="3.86" fill="#466887" fill-opacity=".75"><title>15 defaults / 66 records (22.73%)</title></circle>
+<circle cx="276.83" cy="232.32" r="3.82" fill="#466887" fill-opacity=".75"><title>14 defaults / 61 records (22.95%)</title></circle>
+<circle cx="286.14" cy="230.36" r="3.88" fill="#466887" fill-opacity=".75"><title>16 defaults / 68 records (23.53%)</title></circle>
+<circle cx="295.45" cy="229.17" r="3.87" fill="#466887" fill-opacity=".75"><title>16 defaults / 67 records (23.88%)</title></circle>
+<circle cx="304.76" cy="227.95" r="3.86" fill="#466887" fill-opacity=".75"><title>16 defaults / 66 records (24.24%)</title></circle>
+<circle cx="314.07" cy="227.80" r="3.90" fill="#466887" fill-opacity=".75"><title>17 defaults / 70 records (24.29%)</title></circle>
+<circle cx="323.38" cy="225.38" r="3.88" fill="#466887" fill-opacity=".75"><title>17 defaults / 68 records (25.00%)</title></circle>
+<circle cx="332.69" cy="225.38" r="3.88" fill="#466887" fill-opacity=".75"><title>17 defaults / 68 records (25.00%)</title></circle>
+<circle cx="342.00" cy="225.38" r="3.91" fill="#466887" fill-opacity=".75"><title>18 defaults / 72 records (25.00%)</title></circle>
+<circle cx="351.31" cy="224.12" r="3.87" fill="#466887" fill-opacity=".75"><title>17 defaults / 67 records (25.37%)</title></circle>
+<circle cx="360.62" cy="224.12" r="3.87" fill="#466887" fill-opacity=".75"><title>17 defaults / 67 records (25.37%)</title></circle>
+<circle cx="369.93" cy="224.04" r="3.83" fill="#466887" fill-opacity=".75"><title>16 defaults / 63 records (25.40%)</title></circle>
+<circle cx="379.24" cy="222.97" r="3.90" fill="#466887" fill-opacity=".75"><title>18 defaults / 70 records (25.71%)</title></circle>
+<circle cx="388.55" cy="222.97" r="3.90" fill="#466887" fill-opacity=".75"><title>18 defaults / 70 records (25.71%)</title></circle>
+<circle cx="397.86" cy="220.10" r="3.84" fill="#466887" fill-opacity=".75"><title>17 defaults / 64 records (26.56%)</title></circle>
+<circle cx="407.17" cy="219.07" r="3.87" fill="#466887" fill-opacity=".75"><title>18 defaults / 67 records (26.87%)</title></circle>
+<circle cx="416.48" cy="218.59" r="4.37" fill="#466887" fill-opacity=".75"><title>37 defaults / 137 records (27.01%)</title></circle>
+<circle cx="425.79" cy="218.59" r="5.06" fill="#466887" fill-opacity=".75"><title>74 defaults / 274 records (27.01%)</title></circle>
+<circle cx="435.10" cy="217.69" r="3.86" fill="#466887" fill-opacity=".75"><title>18 defaults / 66 records (27.27%)</title></circle>
+<circle cx="444.41" cy="215.43" r="3.88" fill="#466887" fill-opacity=".75"><title>19 defaults / 68 records (27.94%)</title></circle>
+<circle cx="453.72" cy="215.43" r="4.37" fill="#466887" fill-opacity=".75"><title>38 defaults / 136 records (27.94%)</title></circle>
+<circle cx="463.03" cy="215.04" r="4.38" fill="#466887" fill-opacity=".75"><title>39 defaults / 139 records (28.06%)</title></circle>
+<circle cx="472.34" cy="214.02" r="3.87" fill="#466887" fill-opacity=".75"><title>19 defaults / 67 records (28.36%)</title></circle>
+<circle cx="481.66" cy="214.02" r="3.87" fill="#466887" fill-opacity=".75"><title>19 defaults / 67 records (28.36%)</title></circle>
+<circle cx="490.97" cy="214.02" r="3.87" fill="#466887" fill-opacity=".75"><title>19 defaults / 67 records (28.36%)</title></circle>
+<circle cx="500.28" cy="214.02" r="3.87" fill="#466887" fill-opacity=".75"><title>19 defaults / 67 records (28.36%)</title></circle>
+<circle cx="509.59" cy="213.30" r="3.90" fill="#466887" fill-opacity=".75"><title>20 defaults / 70 records (28.57%)</title></circle>
+<circle cx="518.90" cy="213.30" r="3.90" fill="#466887" fill-opacity=".75"><title>20 defaults / 70 records (28.57%)</title></circle>
+<circle cx="528.21" cy="211.28" r="3.91" fill="#466887" fill-opacity=".75"><title>21 defaults / 72 records (29.17%)</title></circle>
+<circle cx="537.52" cy="210.45" r="3.88" fill="#466887" fill-opacity=".75"><title>20 defaults / 68 records (29.41%)</title></circle>
+<circle cx="546.83" cy="208.97" r="3.87" fill="#466887" fill-opacity=".75"><title>20 defaults / 67 records (29.85%)</title></circle>
+<circle cx="556.14" cy="208.97" r="3.87" fill="#466887" fill-opacity=".75"><title>20 defaults / 67 records (29.85%)</title></circle>
+<circle cx="565.45" cy="208.46" r="3.90" fill="#466887" fill-opacity=".75"><title>21 defaults / 70 records (30.00%)</title></circle>
+<circle cx="574.76" cy="207.44" r="3.86" fill="#466887" fill-opacity=".75"><title>20 defaults / 66 records (30.30%)</title></circle>
+<circle cx="584.07" cy="206.99" r="3.89" fill="#466887" fill-opacity=".75"><title>21 defaults / 69 records (30.43%)</title></circle>
+<circle cx="593.38" cy="203.63" r="3.90" fill="#466887" fill-opacity=".75"><title>22 defaults / 70 records (31.43%)</title></circle>
+<circle cx="602.69" cy="203.63" r="3.90" fill="#466887" fill-opacity=".75"><title>22 defaults / 70 records (31.43%)</title></circle>
+<circle cx="612.00" cy="202.08" r="3.89" fill="#466887" fill-opacity=".75"><title>22 defaults / 69 records (31.88%)</title></circle>
+<circle cx="621.31" cy="198.86" r="3.87" fill="#466887" fill-opacity=".75"><title>22 defaults / 67 records (32.84%)</title></circle>
+<circle cx="630.62" cy="197.18" r="3.86" fill="#466887" fill-opacity=".75"><title>22 defaults / 66 records (33.33%)</title></circle>
+<circle cx="639.93" cy="197.18" r="3.89" fill="#466887" fill-opacity=".75"><title>23 defaults / 69 records (33.33%)</title></circle>
+<circle cx="649.24" cy="195.59" r="3.90" fill="#466887" fill-opacity=".75"><title>24 defaults / 71 records (33.80%)</title></circle>
+<circle cx="658.55" cy="195.44" r="3.85" fill="#466887" fill-opacity=".75"><title>22 defaults / 65 records (33.85%)</title></circle>
+<circle cx="667.86" cy="193.89" r="4.37" fill="#466887" fill-opacity=".75"><title>47 defaults / 137 records (34.31%)</title></circle>
+<circle cx="677.17" cy="190.54" r="3.88" fill="#466887" fill-opacity=".75"><title>24 defaults / 68 records (35.29%)</title></circle>
+<circle cx="686.48" cy="190.24" r="3.85" fill="#466887" fill-opacity=".75"><title>23 defaults / 65 records (35.38%)</title></circle>
+<circle cx="695.79" cy="189.45" r="3.92" fill="#466887" fill-opacity=".75"><title>26 defaults / 73 records (35.62%)</title></circle>
+<circle cx="705.10" cy="189.12" r="3.90" fill="#466887" fill-opacity=".75"><title>25 defaults / 70 records (35.71%)</title></circle>
+<circle cx="714.41" cy="186.51" r="3.93" fill="#466887" fill-opacity=".75"><title>27 defaults / 74 records (36.49%)</title></circle>
+<circle cx="723.72" cy="184.29" r="3.90" fill="#466887" fill-opacity=".75"><title>26 defaults / 70 records (37.14%)</title></circle>
+<circle cx="733.03" cy="183.71" r="3.87" fill="#466887" fill-opacity=".75"><title>25 defaults / 67 records (37.31%)</title></circle>
+<circle cx="742.34" cy="183.08" r="3.84" fill="#466887" fill-opacity=".75"><title>24 defaults / 64 records (37.50%)</title></circle>
+<circle cx="751.66" cy="183.08" r="3.84" fill="#466887" fill-opacity=".75"><title>24 defaults / 64 records (37.50%)</title></circle>
+<circle cx="760.97" cy="181.79" r="3.86" fill="#466887" fill-opacity=".75"><title>25 defaults / 66 records (37.88%)</title></circle>
+<circle cx="770.28" cy="181.06" r="3.83" fill="#466887" fill-opacity=".75"><title>24 defaults / 63 records (38.10%)</title></circle>
+<circle cx="779.59" cy="181.06" r="3.83" fill="#466887" fill-opacity=".75"><title>24 defaults / 63 records (38.10%)</title></circle>
+<circle cx="788.90" cy="178.66" r="3.87" fill="#466887" fill-opacity=".75"><title>26 defaults / 67 records (38.81%)</title></circle>
+<circle cx="798.21" cy="164.20" r="3.85" fill="#466887" fill-opacity=".75"><title>28 defaults / 65 records (43.08%)</title></circle>
+<circle cx="807.52" cy="161.92" r="3.84" fill="#466887" fill-opacity=".75"><title>28 defaults / 64 records (43.75%)</title></circle>
+<circle cx="816.83" cy="160.68" r="3.88" fill="#466887" fill-opacity=".75"><title>30 defaults / 68 records (44.12%)</title></circle>
+<circle cx="826.14" cy="160.68" r="3.88" fill="#466887" fill-opacity=".75"><title>30 defaults / 68 records (44.12%)</title></circle>
+<circle cx="835.45" cy="160.11" r="3.90" fill="#466887" fill-opacity=".75"><title>31 defaults / 70 records (44.29%)</title></circle>
+<circle cx="844.76" cy="158.45" r="3.87" fill="#466887" fill-opacity=".75"><title>30 defaults / 67 records (44.78%)</title></circle>
+<circle cx="854.07" cy="157.94" r="3.89" fill="#466887" fill-opacity=".75"><title>31 defaults / 69 records (44.93%)</title></circle>
+<circle cx="863.38" cy="143.26" r="4.37" fill="#466887" fill-opacity=".75"><title>67 defaults / 136 records (49.26%)</title></circle>
+<circle cx="872.69" cy="128.14" r="3.87" fill="#466887" fill-opacity=".75"><title>36 defaults / 67 records (53.73%)</title></circle>
+<circle cx="882.00" cy="110.00" r="3.86" fill="#466887" fill-opacity=".75"><title>39 defaults / 66 records (59.09%)</title></circle>
+<line x1="72" y1="214.63" x2="882" y2="214.63" stroke="#a46b37" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="701" y="190.63" width="181" height="19" fill="#f7f5f0"/>
+<text x="880" y="204.63" text-anchor="end" font-size="12" font-weight="bold" fill="#8c5426">Overall rate 28.18%</text>
+<text x="72" y="330" font-size="11">Lowest rate</text><text x="882" y="330" font-size="11" text-anchor="end">Highest rate</text>
+<text x="30" y="364" font-size="13" font-weight="bold">All 88 profiles contain both outcomes.</text>
+<text x="910" y="364" font-size="12" text-anchor="end" fill="#536070">6,750 labelled records · observed rates, not predictions</text>
+</g></svg>

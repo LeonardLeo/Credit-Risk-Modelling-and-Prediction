@@ -1,57 +1,160 @@
-# Credit Default Prediction
+# Credit Risk Modelling and Prediction
 
-Binary classification on anonymized loan applicant profiles. The task metric is positive-class F1; the submission is hard labels in `Credit Default`.
+An applied credit risk study using anonymised borrower profiles. The project examines how much information is retained when detailed financial records are reduced to broad categories, and whether the remaining information can support meaningful default prediction.
 
-## Solution
+The work combines exploratory analysis, interpretable classification and an investigation of topological features. It also examines what happens when a model encounters a borrower profile that was not present during training.
 
-`train.py` drops two constant columns, ordinal-encodes all 14 usable profile bins (worst-to-best order, including `Home Ownership Profile` as Home Mortgage then Rent), and fits a balanced logistic regression. A decision threshold is tuned on out-of-fold probabilities, then the model is refit on all training rows to label the test set. The script makes no network calls and loads no external model weights.
+## Data at a glance
 
-## Baseline and ceiling
+| Measure | Value |
+| --- | ---: |
+| Labelled records | 6,750 |
+| Unlabelled records | 750 |
+| Recorded profile characteristics | 16 |
+| Characteristics used for modelling | 14 |
+| Distinct labelled profiles | 88 |
+| Default events | 1,902 (28.18%) |
 
-Before modeling, EDA in the script prints class balance (28% default rate), the two constant features, and 88 distinct profile combinations across 6,750 rows. Predicting all defaults gives F1 0.440. Grouping on all 14 usable features and using each group's default rate as a score reaches about 0.462 to 0.464 out of fold; that is effectively the ceiling for these columns. Joint feature variance explains roughly 5% of the target.
+The records represent aggregated, anonymised profiles rather than original individual financial measurements. Many borrowers have identical features but different outcomes. This limits the granularity of any prediction.
 
-## Validation
+![Observed default rates across all 88 profiles](docs/assets/profile-distribution.svg)
 
-Five-fold stratified cross-validation with `random_state=42`. The ordinal encoder is refit inside each fold. Out-of-fold probabilities are pooled and scanned for the F1-maximizing threshold on `[0.05, 0.95)` in steps of 0.005; the winning value is used for test predictions (not hard-coded). Reported validation score: OOF F1 0.464 at threshold 0.400. No private holdout score is available locally.
+All 88 profiles have both defaulting and non-defaulting records. Observed profile default rates range from 4.35% to 59.09%, even though the underlying features cannot distinguish borrowers within a profile. Regenerate this figure with `python -m credit_risk.figures`.
 
-Threshold tuning on pooled OOF is mildly optimistic. The test set has 750 rows, so the graded F1 can move by more than the gap between candidates here.
+See [data provenance and field definitions](data/README.md) before interpreting the results.
 
-## Model selection
+## What the project does
 
-Selection rule: among honest per-applicant out-of-fold scores (5-fold stratified CV, `random_state=42`, encoder refit inside each fold), keep the approach with the highest OOF F1. Ties go to the simpler, faster model.
+1. Validates the data schema, identifiers, labels and category values.
+2. Summarises missingness, repeated profiles, feature distributions and observed default rates.
+3. Fits a balanced logistic regression with explicit ordinal encoding. A categorical encoding option tests sensitivity to the ordering assumptions.
+4. Uses nested stratified cross-validation to select classification thresholds without using the outer validation labels. A separate profile-group evaluation tests transfer to unseen profiles.
+5. Fits a sigmoid probability calibrator using inner-fold predictions, evaluates probability accuracy and exports both raw scores and probability estimates.
+6. Fits the final model on the labelled data and generates scores for the unlabelled records, alongside an interactive HTML analytical report.
+7. Optionally investigates persistent homology in local neighbourhoods of the feature space using the same evaluation procedure.
 
-| Candidate | OOF F1 | Notes |
-|-----------|--------|-------|
-| All-ones baseline | 0.440 | Predict default for every row |
-| LightGBM / XGBoost (tuned variants) | 0.460-0.461 | Early-stop at ~5 trees |
-| Full-profile group-mean lookup | 0.462 | OOF default rate per 14-feature combination |
-| TDA bridge B (PCA + local barcodes) | 0.463 | Did not beat logistic |
-| Ordinal logistic (final) | 0.464 | `class_weight="balanced"`, threshold from OOF sweep |
+## Run locally
 
-Development path to the final script: (1) profile lookup established the ~0.46 ceiling; (2) gradient boosting and a 60-configuration screening pass (models, scalers, selectors, ADASYN) did not beat logistic; (3) a persistent-homology barcode pipeline reached high accuracy on landmark subsamples but did not improve per-applicant OOF; (4) the final `train.py` keeps ordinal encoding plus balanced logistic regression as the top honest per-row score.
-
-## Other work (not in `train.py`)
-
-A multi-model screening pipeline (ADASYN, scalers, selectors, randomized LightGBM) produced no gain above ~0.46 and was dropped.
-
-A persistent-homology barcode pipeline was reproduced (ordinal encode, MinMax, PCA, balanced landmark subsamples at 60%, `ripser` H0/H1 barcodes, shuffled combined dataset). Classifying those barcode rows reached F1 0.90-0.98, but that task labels which class a large same-class subsample came from, not individual applicants. Three per-row bridges scored 0.440-0.463 OOF and did not beat logistic.
-
-## Limitations
-
-The feature set is capped: 88 recurring profiles, weak separation within each profile, and no `Id` leakage (checked). Leaderboard scores on 750 rows span roughly 0.46-0.54; values above the ~0.47 in-sample lookup ceiling are likely test-set variance, not a stronger model.
-
-## Run
-
-Python 3.11. From a clean environment:
+Python 3.11 is recommended.
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate        # Windows
-pip install -r requirements.txt
-pip check
+# Windows: .venv\Scripts\activate
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip check
 python train.py
+python -m unittest discover -s tests -v
 ```
 
-On Linux/macOS, activate with `source .venv/bin/activate`.
+Open `outputs/report.html` in a browser. The report is generated from the run and does not require a web server.
 
-Output: `submission/submission.csv` only. Verified in a local Python 3.11 venv with `pip check` passing.
+For matched-fold feature removal and category-level analysis of the ordinal model:
+
+```bash
+python -m credit_risk.interpretation
+```
+
+Open `outputs/interpretation.html` to inspect feature sensitivity, variation across the five folds, and observed versus estimated default rates by category.
+
+To examine the encoding assumptions or topological features separately:
+
+```bash
+python train.py --model categorical --output outputs/categorical
+python -m pip install -r requirements-research.txt
+python train.py --model topology --output outputs/topology
+python -m credit_risk.compare outputs
+```
+
+Open `outputs/comparison.html` for a single comparison of all three modelling approaches.
+
+To investigate the role of reporting information and assemble the complete research workspace:
+
+```bash
+python -m credit_risk.robustness
+python -m credit_risk.workspace outputs
+```
+
+Open `outputs/index.html`. It links all six analytical reports and summarises the main findings. Generate the ordinal interpretation and all three model runs first.
+
+## Research workspace preview
+
+Actual Chromium captures from the successful research and browser verification run.
+
+![Research workspace and report navigation](docs/assets/screenshots/workspace.png)
+
+<details>
+<summary>Data, model diagnostics, feature interpretation and reporting sensitivity</summary>
+
+![Ordinal model and profile distribution](docs/assets/screenshots/ordinal.png)
+
+![Held-out model diagnostic charts](docs/assets/screenshots/diagnostics.png)
+
+![Feature sensitivity report](docs/assets/screenshots/interpretation.png)
+
+![Reporting sensitivity and model comparison](docs/assets/screenshots/robustness.png)
+
+</details>
+
+Reproduce all captures by following the run instructions above and running the browser checks. See [verification history](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions) for the associated results.
+
+## Output files
+
+| File | Contents |
+| --- | --- |
+| report.html | Data quality, ROC and precision-recall curves, score distributions, reliability plots, threshold explorer and limitations |
+| metrics.json | Pooled and fold-level validation metrics, thresholds and training configuration |
+| profile_summary.csv | Observed default counts and rates for each labelled profile |
+| feature_summary.csv | Counts, missing values and cardinality by feature |
+| feature_effects.csv | Logistic coefficients on the fitted feature scale |
+| interpretation.html | Ordinal-model feature removal and category diagnostics |
+| feature_ablation_summary.csv / feature_ablation_folds.csv | Matched-fold AUC changes and fold variation |
+| category_diagnostics.csv | Observed and estimated rates, sample counts and flagged shares |
+| robustness.html | Matched comparison of financial and reporting feature groups |
+| reporting_sensitivity.csv / reporting_resampling.csv | Paired model results and conditional profile-resampling ranges |
+| index.html | Unified research workspace |
+| validation_predictions.csv | Out-of-fold scores and decisions for both validation schemes |
+| predictions.csv | Identifier, weighted model score, estimated probability and predicted default indicator |
+| model.joblib | Fitted pipeline, probability calibrator, feature schema and chosen threshold |
+
+The weighted model score and sigmoid-adjusted probability estimate are separate outputs. The latter is evaluated on outer-fold predictions against a training-prevalence reference. Neither establishes an externally validated probability of default. The classification threshold is a research setting, not a lending policy.
+
+## Interpretation
+
+The first verified nested evaluation found modest separation between the two outcome classes:
+
+| Model | Row F1 | Row ROC AUC | Unseen-profile F1 | Unseen-profile ROC AUC |
+| --- | ---: | ---: | ---: | ---: |
+| Ordinal logistic | 0.464 | 0.604 | 0.459 | 0.596 |
+| Categorical logistic | 0.464 | 0.599 | 0.456 | 0.590 |
+| Topological features | 0.459 | 0.605 | 0.456 | 0.591 |
+
+These results are from the [verified run](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions/runs/48101576584), before the separate calibration diagnostics were introduced. They describe the raw scores and fold-specific decisions. The simpler ordinal representation remains the default; topological features did not consistently improve individual prediction. Fresh results are generated when the project is run.
+
+A subsequent [verified probability evaluation](https://github.com/LeonardLeo/credit-default-prediction-ai-big-data/actions/runs/48103364401) returned the following Brier scores (lower is better):
+
+| Model | Row, calibrated | Unseen profile, calibrated |
+| --- | ---: | ---: |
+| Ordinal logistic | 0.1963 | 0.1973 |
+| Categorical logistic | 0.1967 | 0.1983 |
+| Topological features | 0.1963 | 0.1979 |
+| Training prevalence reference | 0.2024 | 0.2024 |
+
+The ordinal model's unadjusted row Brier score was 0.2406. Calibration improved the score, but the advantage over the prevalence reference was small. These are internal validation results, not external lending performance.
+
+The profile-group analysis is particularly important because random row splits can put identical profile descriptions in both training and validation. Even group-based validation cannot establish performance on a new lender, geography or time period.
+
+Read [methodology and limitations](docs/methodology.md) for the full evaluation design and [topological research](docs/topology.md) for the scope of that investigation.
+
+## Project structure
+
+```text
+data/              Input data and provenance
+credit_risk/       Data checks, modelling and reporting
+research/          Optional topological feature extraction
+docs/              Methodology and research notes
+tests/             Automated verification
+train.py           Command-line entry point
+```
+
+The project is intended for research and education. It does not provide automated lending decisions or establish the suitability of any borrower for credit. The MIT licence covers the project code and documentation; dataset permissions must be checked separately.
